@@ -57,10 +57,10 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 1 | — | $7,759,830 |
-| `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
-| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 20 | — | $735,990 |
+| `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 1 | — | $388,519 |
+| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 33 | — | $735,990 |
 | `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 2 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
@@ -70,19 +70,22 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████          3 (75.0%)
-SG  ██████░░░░░░░░░░░░          1 (25.0%)
+HK  ██████████████████         67 (85.9%)
+US  ██░░░░░░░░░░░░░░░░          8 (10.3%)
+SG  ░░░░░░░░░░░░░░░░░░          1 (1.3%)
+RO  ░░░░░░░░░░░░░░░░░░          1 (1.3%)
+FR  ░░░░░░░░░░░░░░░░░░          1 (1.3%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-11-28` | 10,018 | **1.0×** |
+| `2026-11-28` | 19,368 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (90)` &middot; `hop (18)` &middot; `neo (17)` &middot; `bank (16)` &middot; `maple (14)` &middot; `tron (14)` &middot; `bofa (12)` &middot; `eos (12)` &middot; `sui (11)` &middot; `service (9)` &middot; `portal (8)` &middot; `near (8)` &middot; `official (7)` &middot; `base (7)` &middot; `rug (7)`
+`dia (102)` &middot; `neo (29)` &middot; `hop (28)` &middot; `support (24)` &middot; `maple (22)` &middot; `bank (21)` &middot; `eos (18)` &middot; `join (17)` &middot; `tron (16)` &middot; `portal (16)` &middot; `flint (15)` &middot; `service (14)` &middot; `near (14)` &middot; `auth (13)` &middot; `sui (12)`
 
 ### 📥 Download Threat Intelligence
 
