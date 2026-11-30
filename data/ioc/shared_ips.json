@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-29",
-  "count": 15,
+  "generated": "2026-11-30",
+  "count": 5,
   "ips": [
     {
       "ip": "207.207.210.229",
-      "count": 49,
+      "count": 46,
       "country": "US",
       "domains": [
         "akqtmvlespru.sbs",
@@ -19,12 +19,10 @@
         "hqmtvezsrpla.sbs",
         "hqvntmzrelsa.sbs",
         "hzqptlaveums.sbs",
-        "ktg882jjg.qpon",
         "kxqtlmvezsar.sbs",
         "kzqtnvlpmaes.sbs",
         "lhqtmzseavpu.sbs",
         "mavqzlheptus.sbs",
-        "mdk649rsd.qpon",
         "mpqvzlhasert.sbs",
         "mxqvhzastple.sbs",
         "mzqhetrlvupa.sbs",
@@ -51,7 +49,6 @@
         "xzqtmvesralu.sbs",
         "yqhtplvxesam.sbs",
         "yqtslazmphev.sbs",
-        "ysp890zns.qpon",
         "zkmetuvlqsha.sbs",
         "zmqteuslvhar.sbs",
         "zmtlqhepavus.sbs",
@@ -60,7 +57,7 @@
     },
     {
       "ip": "207.207.210.107",
-      "count": 44,
+      "count": 43,
       "country": "US",
       "domains": [
         "1xbetmania.sbs",
@@ -75,7 +72,6 @@
         "kqhzpmltvsae.sbs",
         "kqtmzavplshe.sbs",
         "lmqezstrphau.sbs",
-        "lordfilmdestinies.sbs",
         "lvqmtesrapzu.sbs",
         "meqvtlzsrapu.sbs",
         "mrqztuveplas.sbs",
@@ -107,151 +103,6 @@
         "zmlspqutevah.sbs",
         "zqehmptsaluv.sbs",
         "zqpmhaltuves.sbs"
-      ]
-    },
-    {
-      "ip": "20.255.186.227",
-      "count": 11,
-      "country": "HK",
-      "domains": [
-        "ayhiifn5d0.qpon",
-        "bdvmnao923.qpon",
-        "chn3i881ai0xl5p9.qpon",
-        "k11ph8sh1o.qpon",
-        "mby5nhexf399r5teah.qpon",
-        "n5moeo.qpon",
-        "vy9870.qpon",
-        "wnoj8f5blto7jii2a.qpon",
-        "xebilnf4qg.qpon",
-        "xmhmkyzinq.qpon",
-        "yudsfulhyy.qpon"
-      ]
-    },
-    {
-      "ip": "57.158.91.102",
-      "count": 10,
-      "country": "HK",
-      "domains": [
-        "0xjcv6n8k3x1rsaqe.qpon",
-        "fplalrkwhsihag7vti.qpon",
-        "pjw87fnho6.qpon",
-        "qje9wjx0fg.qpon",
-        "sjxw716jah.qpon",
-        "trahvlw9qr.qpon",
-        "uorz2530uzew6n93.qpon",
-        "v78rrnmehk.qpon",
-        "wawzkglxom.qpon",
-        "yiobtt1p5i.qpon"
-      ]
-    },
-    {
-      "ip": "34.92.213.62",
-      "count": 10,
-      "country": "HK",
-      "domains": [
-        "1yzcfu.qpon",
-        "5220pz6z5k0avnjeg0.qpon",
-        "87hsz2vfmw.qpon",
-        "947o0bo9yz3nprzo.qpon",
-        "kijsrfyve7.qpon",
-        "lcvq31ls7s.qpon",
-        "q1oa8pzn0u3yx0yg26yz.qpon",
-        "ru5qno0kt8.qpon",
-        "t02wh4iwnom60kxnaz.qpon",
-        "zmjtcio14t.qpon"
-      ]
-    },
-    {
-      "ip": "20.255.43.255",
-      "count": 9,
-      "country": "HK",
-      "domains": [
-        "83y3k0.qpon",
-        "8t43w91ht5.qpon",
-        "btaei9hxcx.qpon",
-        "c5nhw0deod.qpon",
-        "imzbfkxtvlzi8a1m.qpon",
-        "lfzka3pcca7bybujg.qpon",
-        "ph9fw3odvd.qpon",
-        "txvrnsu37m.qpon",
-        "xqmfm32dci.qpon"
-      ]
-    },
-    {
-      "ip": "20.239.43.23",
-      "count": 8,
-      "country": "HK",
-      "domains": [
-        "0ibi8iha5w.qpon",
-        "6qpa6ux5cwpgl5yen5mq.qpon",
-        "9bxifstfzgrszplin2.qpon",
-        "mdyhkmhnlu.qpon",
-        "n34vsd832w.qpon",
-        "qy2x10j2hi.qpon",
-        "uh5nukdufq6x2kq6e.qpon",
-        "zhdwgogkcy.qpon"
-      ]
-    },
-    {
-      "ip": "20.2.49.99",
-      "count": 7,
-      "country": "HK",
-      "domains": [
-        "2iw5k3tka7.qpon",
-        "bgrzjhnv3l.qpon",
-        "rdhrncyl53v0sgsmu.qpon",
-        "sgb4qraahgmt.qpon",
-        "uixunx2ubr1u2mbm3.qpon",
-        "xru4f6osi8j3temy4f.qpon",
-        "xtllc5n336.qpon"
-      ]
-    },
-    {
-      "ip": "20.6.156.43",
-      "count": 7,
-      "country": "HK",
-      "domains": [
-        "4ihzulabbwvczih3y7.qpon",
-        "9x964hoeca893zm84khr.qpon",
-        "casaroc673ct.qpon",
-        "ghlq61n7d3.qpon",
-        "k3skronfqb.qpon",
-        "ux0544l4v8.qpon",
-        "w3qdlt8ohhcmpeut9c.qpon"
-      ]
-    },
-    {
-      "ip": "34.92.116.61",
-      "count": 5,
-      "country": "HK",
-      "domains": [
-        "a31tsao5vm.qpon",
-        "az0oz9st1l.qpon",
-        "mwdinvxir0.qpon",
-        "okt10py7ixsfrh4hi.qpon",
-        "w46sblr5e1.qpon"
-      ]
-    },
-    {
-      "ip": "188.114.97.3",
-      "count": 4,
-      "country": "",
-      "domains": [
-        "3bnx23aq.cfd",
-        "hdstreamz.cfd",
-        "salamise.cyou",
-        "umia-finance.icu"
-      ]
-    },
-    {
-      "ip": "188.114.96.3",
-      "count": 4,
-      "country": "",
-      "domains": [
-        "app-fomo.icu",
-        "qp0tvp7r.cfd",
-        "rtphiusky388.sbs",
-        "sadovodreabg.buzz"
       ]
     },
     {
