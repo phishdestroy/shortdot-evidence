@@ -1,0 +1,73 @@
+{
+  "month": "2026-12",
+  "generated": "2026-12-01",
+  "total_domains": 7266,
+  "total_rev_retail": 113188.84,
+  "total_rev_wholesale": 8762.15,
+  "total_icann_fees": 182416.5,
+  "avg_reg_days": 365,
+  "deployment_rate": 0.4,
+  "fresh_pct": 100.0,
+  "unranked_pct": 100.0,
+  "correlation_pct": 0.1,
+  "serial_registrants": 0,
+  "legit_count": 0,
+  "tld_stats": {
+    "icu": {
+      "count": 725,
+      "deployed": 2,
+      "no_ip": 723,
+      "deploy_rate": 0.3,
+      "revenue": 471.25,
+      "price": 0.65
+    },
+    "bond": {
+      "count": 542,
+      "deployed": 0,
+      "no_ip": 542,
+      "deploy_rate": 0.0,
+      "revenue": 3523.0,
+      "price": 6.5
+    },
+    "cyou": {
+      "count": 3069,
+      "deployed": 2,
+      "no_ip": 3067,
+      "deploy_rate": 0.1,
+      "revenue": 1994.85,
+      "price": 0.65
+    },
+    "sbs": {
+      "count": 1166,
+      "deployed": 14,
+      "no_ip": 1152,
+      "deploy_rate": 1.2,
+      "revenue": 757.9,
+      "price": 0.65
+    },
+    "cfd": {
+      "count": 1421,
+      "deployed": 7,
+      "no_ip": 1414,
+      "deploy_rate": 0.5,
+      "revenue": 923.65,
+      "price": 0.65
+    },
+    "buzz": {
+      "count": 312,
+      "deployed": 0,
+      "no_ip": 312,
+      "deploy_rate": 0.0,
+      "revenue": 1014.0,
+      "price": 3.25
+    },
+    "qpon": {
+      "count": 31,
+      "deployed": 1,
+      "no_ip": 30,
+      "deploy_rate": 3.2,
+      "revenue": 77.5,
+      "price": 2.5
+    }
+  }
+}
