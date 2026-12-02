@@ -37,7 +37,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-01`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-02`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -60,7 +60,7 @@ They were meant to be <i>counted.</i><br/>
 | `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
-| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 2 | — | $735,990 |
+| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
 | `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 1 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
@@ -70,20 +70,22 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████          9 (64.3%)
-HK  ████████░░░░░░░░░░          4 (28.6%)
-RU  ██░░░░░░░░░░░░░░░░          1 (7.1%)
+US  ██████████████████         17 (48.6%)
+HK  ███████░░░░░░░░░░░          7 (20.0%)
+DE  ████░░░░░░░░░░░░░░          4 (11.4%)
+RU  ████░░░░░░░░░░░░░░          4 (11.4%)
+GE  ███░░░░░░░░░░░░░░░          3 (8.6%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-01` | 7,266 | **1.0×** |
+| `2026-12-02` | 15,044 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (39)` &middot; `bonus (14)` &middot; `hop (12)` &middot; `portal (12)` &middot; `secure (8)` &middot; `bofa (8)` &middot; `steam (6)` &middot; `tron (6)` &middot; `service (6)` &middot; `neo (5)` &middot; `quest (4)` &middot; `auth (4)` &middot; `drift (4)` &middot; `ergo (4)` &middot; `maple (4)`
+`dia (46)` &middot; `hop (24)` &middot; `neo (21)` &middot; `near (20)` &middot; `drift (18)` &middot; `eos (18)` &middot; `rug (16)` &middot; `auth (13)` &middot; `wise (13)` &middot; `access (12)` &middot; `portal (12)` &middot; `service (12)` &middot; `maple (12)` &middot; `fund (11)` &middot; `sui (11)`
 
 ### 📥 Download Threat Intelligence
 
