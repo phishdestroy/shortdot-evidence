@@ -1,5 +1,11 @@
 {
-  "generated": "2026-12-02",
-  "count": 0,
-  "registrants": []
+  "generated": "2026-12-03",
+  "count": 1,
+  "registrants": [
+    {
+      "email": "vas@email.cz",
+      "count": 5,
+      "domains": []
+    }
+  ]
 }
