@@ -57,7 +57,7 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 3 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 1 | — | $388,519 |
 | `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
@@ -70,23 +70,25 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         17 (40.5%)
-RU  ███████████░░░░░░░         11 (26.2%)
-GE  ███████░░░░░░░░░░░          7 (16.7%)
-SC  ████░░░░░░░░░░░░░░          4 (9.5%)
-DE  ██░░░░░░░░░░░░░░░░          2 (4.8%)
-TR  █░░░░░░░░░░░░░░░░░          1 (2.4%)
+US  ██████████████████         24 (41.4%)
+RU  ████████░░░░░░░░░░         11 (19.0%)
+GE  █████░░░░░░░░░░░░░          7 (12.1%)
+DE  ███░░░░░░░░░░░░░░░          5 (8.6%)
+SC  ███░░░░░░░░░░░░░░░          4 (6.9%)
+NL  ██░░░░░░░░░░░░░░░░          3 (5.2%)
+HK  █░░░░░░░░░░░░░░░░░          2 (3.4%)
+TR  ░░░░░░░░░░░░░░░░░░          1 (1.7%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-04` | 15,502 | **1.0×** |
+| `2026-12-04` | 28,673 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (31)` &middot; `hop (21)` &middot; `zoom (19)` &middot; `support (16)` &middot; `bonus (12)` &middot; `tron (12)` &middot; `portal (10)` &middot; `service (9)` &middot; `gift (8)` &middot; `capital (8)` &middot; `maker (6)` &middot; `metamask (6)` &middot; `sui (5)` &middot; `bank (5)` &middot; `eos (5)`
+`dia (59)` &middot; `hop (40)` &middot; `zoom (32)` &middot; `service (28)` &middot; `bonus (23)` &middot; `support (22)` &middot; `eos (19)` &middot; `tron (16)` &middot; `rug (16)` &middot; `base (14)` &middot; `portal (14)` &middot; `gift (13)` &middot; `access (12)` &middot; `gmx (12)` &middot; `finance (11)`
 
 ### 📥 Download Threat Intelligence
 

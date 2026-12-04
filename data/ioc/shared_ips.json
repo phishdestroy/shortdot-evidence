@@ -1,10 +1,10 @@
 {
   "generated": "2026-12-04",
-  "count": 7,
+  "count": 8,
   "ips": [
     {
       "ip": "188.114.97.3",
-      "count": 18,
+      "count": 19,
       "country": "",
       "domains": [
         "aerovector-consulting.sbs",
@@ -15,6 +15,7 @@
         "fenchurch-st-collective.sbs",
         "food-industry-quantified.sbs",
         "id72738.sbs",
+        "lincolnelectrictytyfg.cfd",
         "lulu-organics.cfd",
         "meadway-consultancy.sbs",
         "nspkpay.icu",
@@ -81,6 +82,18 @@
       ]
     },
     {
+      "ip": "207.207.210.107",
+      "count": 5,
+      "country": "US",
+      "domains": [
+        "deliveryservice.buzz",
+        "ifrit.bond",
+        "linga.buzz",
+        "mevbot.cfd",
+        "siat.cfd"
+      ]
+    },
+    {
       "ip": "176.126.101.82",
       "count": 5,
       "country": "GE",
@@ -93,6 +106,17 @@
       ]
     },
     {
+      "ip": "207.207.210.229",
+      "count": 4,
+      "country": "US",
+      "domains": [
+        "100convert.bond",
+        "gthr.buzz",
+        "lordfilmstaircase.sbs",
+        "pyxis.icu"
+      ]
+    },
+    {
       "ip": "45.203.216.44",
       "count": 4,
       "country": "SC",
@@ -101,17 +125,6 @@
         "lwp5alpe6n3bwiu.icu",
         "p7hgq2ggo7vskr1.icu",
         "sjaj3quw3aut69i.icu"
-      ]
-    },
-    {
-      "ip": "207.207.210.107",
-      "count": 4,
-      "country": "US",
-      "domains": [
-        "deliveryservice.buzz",
-        "ifrit.bond",
-        "linga.buzz",
-        "mevbot.cfd"
       ]
     }
   ]
