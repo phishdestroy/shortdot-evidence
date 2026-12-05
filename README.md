@@ -37,7 +37,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-04`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-05`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -57,11 +57,11 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 3 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 2 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
-| `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 1 | — | $388,519 |
+| `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
 | `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
-| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 1 | — | $467,654 |
+| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 0 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
 
@@ -70,25 +70,22 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         24 (41.4%)
-RU  ████████░░░░░░░░░░         11 (19.0%)
-GE  █████░░░░░░░░░░░░░          7 (12.1%)
-DE  ███░░░░░░░░░░░░░░░          5 (8.6%)
-SC  ███░░░░░░░░░░░░░░░          4 (6.9%)
-NL  ██░░░░░░░░░░░░░░░░          3 (5.2%)
-HK  █░░░░░░░░░░░░░░░░░          2 (3.4%)
-TR  ░░░░░░░░░░░░░░░░░░          1 (1.7%)
+US  ██████████████████          7 (43.8%)
+DE  ███████░░░░░░░░░░░          3 (18.8%)
+NL  ███████░░░░░░░░░░░          3 (18.8%)
+HK  █████░░░░░░░░░░░░░          2 (12.5%)
+CA  ██░░░░░░░░░░░░░░░░          1 (6.2%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-04` | 28,673 | **1.0×** |
+| `2026-12-05` | 13,171 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (59)` &middot; `hop (40)` &middot; `zoom (32)` &middot; `service (28)` &middot; `bonus (23)` &middot; `support (22)` &middot; `eos (19)` &middot; `tron (16)` &middot; `rug (16)` &middot; `base (14)` &middot; `portal (14)` &middot; `gift (13)` &middot; `access (12)` &middot; `gmx (12)` &middot; `finance (11)`
+`dia (28)` &middot; `hop (19)` &middot; `service (19)` &middot; `eos (14)` &middot; `zoom (13)` &middot; `base (12)` &middot; `rug (12)` &middot; `bonus (11)` &middot; `gmx (10)` &middot; `finance (9)` &middot; `access (9)` &middot; `fund (8)` &middot; `connect (7)` &middot; `neo (7)` &middot; `auth (7)`
 
 ### 📥 Download Threat Intelligence
 
