@@ -896580,6 +896580,7 @@ joinneighborhood.sbs
 joinneighborhoodspot.sbs
 joinnetwise.buzz
 joinneural.sbs
+joinnewmeeting.sbs
 joinnewworldmanagement.icu
 joinnex.bond
 joinnglive.cfd
@@ -896776,6 +896777,7 @@ jojo-betmobil.cfd
 jojo-betresmi.icu
 jojo-erisim.icu
 jojo-giris-adresi.sbs
+jojo-girisyerri.icu
 jojo-guncel.icu
 jojo-guvenligiris.icu
 jojo-jojobetbonus.icu
