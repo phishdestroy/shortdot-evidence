@@ -59,7 +59,7 @@ They were meant to be <i>counted.</i><br/>
 |:--|--:|--:|--:|--:|--:|--:|
 | `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
-| `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
+| `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 1 | — | $388,519 |
 | `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
 | `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 0 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
@@ -70,20 +70,22 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████          3 (60.0%)
-NL  ██████░░░░░░░░░░░░          1 (20.0%)
-PL  ██████░░░░░░░░░░░░          1 (20.0%)
+GE  ██████████████████         10 (38.5%)
+SC  ██████████████░░░░          8 (30.8%)
+US  ██████████░░░░░░░░          6 (23.1%)
+NL  █░░░░░░░░░░░░░░░░░          1 (3.8%)
+PL  █░░░░░░░░░░░░░░░░░          1 (3.8%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-06` | 10,790 | **1.0×** |
+| `2026-12-06` | 15,631 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (33)` &middot; `hop (16)` &middot; `portal (12)` &middot; `aura (8)` &middot; `official (7)` &middot; `sui (7)` &middot; `service (7)` &middot; `base (7)` &middot; `orca (7)` &middot; `seed (6)` &middot; `bonus (6)` &middot; `tron (6)` &middot; `drop (5)` &middot; `maple (5)` &middot; `neo (4)`
+`dia (50)` &middot; `hop (26)` &middot; `portal (18)` &middot; `tron (14)` &middot; `aura (12)` &middot; `service (12)` &middot; `official (11)` &middot; `base (10)` &middot; `secure (9)` &middot; `sui (9)` &middot; `maple (9)` &middot; `bonus (9)` &middot; `steam (8)` &middot; `orca (8)` &middot; `drop (8)`
 
 ### 📥 Download Threat Intelligence
 

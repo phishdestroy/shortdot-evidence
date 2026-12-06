@@ -1,5 +1,129 @@
 {
   "generated": "2026-12-06",
-  "count": 0,
-  "ips": []
+  "count": 5,
+  "ips": [
+    {
+      "ip": "188.114.97.3",
+      "count": 38,
+      "country": "",
+      "domains": [
+        "blitzshuttle.sbs",
+        "carpoold.sbs",
+        "cerocode.sbs",
+        "egyptianmuseums.sbs",
+        "egyptmuseumguide.sbs",
+        "gartensets.sbs",
+        "gogrounds.sbs",
+        "joincultivara.sbs",
+        "k-g-game.cfd",
+        "k-game-kg.sbs",
+        "k-gamecc.cfd",
+        "k-gamecc.sbs",
+        "k-gamee-web.cfd",
+        "k-gameweb.sbs",
+        "kg-kg.cfd",
+        "kg-kgame.sbs",
+        "kgame-g.sbs",
+        "kgame-m.sbs",
+        "kgameapp.cfd",
+        "kgamec.cfd",
+        "kgamec.sbs",
+        "kgamee.sbs",
+        "kgkgame.sbs",
+        "kk-game.cfd",
+        "kk-gg.cfd",
+        "kkgame-app.sbs",
+        "kkgame-web.sbs",
+        "kkgamec.cfd",
+        "loungeairport.sbs",
+        "mingala888.sbs",
+        "museumofegypt.sbs",
+        "nf555.sbs",
+        "nguyenhoang.bond",
+        "seaboyerforge.sbs",
+        "stonehitters.sbs",
+        "wheretokids.sbs",
+        "willandshanna.sbs",
+        "zenwedigital.sbs"
+      ]
+    },
+    {
+      "ip": "188.114.96.3",
+      "count": 30,
+      "country": "",
+      "domains": [
+        "autoknifepro.sbs",
+        "bastelserver.sbs",
+        "bugstrixscan.sbs",
+        "currydownsmotel.sbs",
+        "duehawk.sbs",
+        "etnalime.sbs",
+        "freakshowcamp.sbs",
+        "g-kgame.sbs",
+        "hostingmodern.sbs",
+        "icefrog777.cfd",
+        "k-g-game.sbs",
+        "k-gameapp.cfd",
+        "k-gamee-web.sbs",
+        "kg-app.cfd",
+        "kg-gamee.cfd",
+        "kg-gamee.sbs",
+        "kgame-app.sbs",
+        "kgame-e.cfd",
+        "kgame-e.sbs",
+        "kgame-g.cfd",
+        "kgame-k-g.sbs",
+        "kgame-kg.cfd",
+        "kgame-m.cfd",
+        "kk-game.sbs",
+        "litequantai.sbs",
+        "misstidyup.sbs",
+        "stayatfirhill.sbs",
+        "styxboardnests.sbs",
+        "styxcastnests.sbs",
+        "ticketsegyptmusemus.sbs"
+      ]
+    },
+    {
+      "ip": "185.252.210.162",
+      "count": 9,
+      "country": "GE",
+      "domains": [
+        "babylistlife.sbs",
+        "bath-matgift.sbs",
+        "bobochicparislife.sbs",
+        "casualelegancehomefragrancecomall.sbs",
+        "coastportlanddeal.sbs",
+        "goodsandessencesale.sbs",
+        "lodgecastironlink.sbs",
+        "magnatilesmall.sbs",
+        "showercurtainsonlinelife.sbs"
+      ]
+    },
+    {
+      "ip": "154.222.30.66",
+      "count": 8,
+      "country": "SC",
+      "domains": [
+        "4001002-0408-dh.sbs",
+        "4001002-0822.sbs",
+        "6hcf123-0822.sbs",
+        "8582255-0408-dh.sbs",
+        "8582255-0822.sbs",
+        "99221199-0408-dh.sbs",
+        "99221199-0710.sbs",
+        "99221199-0822.sbs"
+      ]
+    },
+    {
+      "ip": "207.207.210.229",
+      "count": 3,
+      "country": "US",
+      "domains": [
+        "bon.qpon",
+        "cl.icu",
+        "damhp.cfd"
+      ]
+    }
+  ]
 }
