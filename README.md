@@ -37,7 +37,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-05`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-06`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -57,7 +57,7 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 3 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
 | `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
@@ -70,23 +70,20 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         10 (47.6%)
-NL  ███████░░░░░░░░░░░          4 (19.0%)
-DE  █████░░░░░░░░░░░░░          3 (14.3%)
-HK  ███░░░░░░░░░░░░░░░          2 (9.5%)
-PL  █░░░░░░░░░░░░░░░░░          1 (4.8%)
-CA  █░░░░░░░░░░░░░░░░░          1 (4.8%)
+US  ██████████████████          3 (60.0%)
+NL  ██████░░░░░░░░░░░░          1 (20.0%)
+PL  ██████░░░░░░░░░░░░          1 (20.0%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-05` | 23,961 | **1.0×** |
+| `2026-12-06` | 10,790 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (61)` &middot; `hop (35)` &middot; `service (26)` &middot; `base (19)` &middot; `eos (17)` &middot; `bonus (17)` &middot; `portal (16)` &middot; `gmx (14)` &middot; `zoom (13)` &middot; `access (13)` &middot; `rug (13)` &middot; `sui (12)` &middot; `fund (12)` &middot; `connect (11)` &middot; `neo (11)`
+`dia (33)` &middot; `hop (16)` &middot; `portal (12)` &middot; `aura (8)` &middot; `official (7)` &middot; `sui (7)` &middot; `service (7)` &middot; `base (7)` &middot; `orca (7)` &middot; `seed (6)` &middot; `bonus (6)` &middot; `tron (6)` &middot; `drop (5)` &middot; `maple (5)` &middot; `neo (4)`
 
 ### 📥 Download Threat Intelligence
 

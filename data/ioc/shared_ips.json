@@ -1,26 +1,5 @@
 {
-  "generated": "2026-12-05",
-  "count": 2,
-  "ips": [
-    {
-      "ip": "207.207.210.229",
-      "count": 3,
-      "country": "US",
-      "domains": [
-        "100convert.bond",
-        "damhp.cfd",
-        "gthr.buzz"
-      ]
-    },
-    {
-      "ip": "188.114.97.3",
-      "count": 3,
-      "country": "",
-      "domains": [
-        "lincolnelectrictytyfg.cfd",
-        "mingala888.sbs",
-        "nf555.sbs"
-      ]
-    }
-  ]
+  "generated": "2026-12-06",
+  "count": 0,
+  "ips": []
 }
