@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06",
-  "count": 5,
+  "generated": "2026-12-07",
+  "count": 4,
   "ips": [
     {
       "ip": "188.114.97.3",
-      "count": 38,
+      "count": 36,
       "country": "",
       "domains": [
         "blitzshuttle.sbs",
@@ -36,9 +36,7 @@
         "kkgame-web.sbs",
         "kkgamec.cfd",
         "loungeairport.sbs",
-        "mingala888.sbs",
         "museumofegypt.sbs",
-        "nf555.sbs",
         "nguyenhoang.bond",
         "seaboyerforge.sbs",
         "stonehitters.sbs",
@@ -49,7 +47,7 @@
     },
     {
       "ip": "188.114.96.3",
-      "count": 30,
+      "count": 29,
       "country": "",
       "domains": [
         "autoknifepro.sbs",
@@ -61,7 +59,6 @@
         "freakshowcamp.sbs",
         "g-kgame.sbs",
         "hostingmodern.sbs",
-        "icefrog777.cfd",
         "k-g-game.sbs",
         "k-gameapp.cfd",
         "k-gamee-web.sbs",
@@ -113,16 +110,6 @@
         "99221199-0408-dh.sbs",
         "99221199-0710.sbs",
         "99221199-0822.sbs"
-      ]
-    },
-    {
-      "ip": "207.207.210.229",
-      "count": 3,
-      "country": "US",
-      "domains": [
-        "bon.qpon",
-        "cl.icu",
-        "damhp.cfd"
       ]
     }
   ]
