@@ -1,121 +1,17 @@
 {
-  "generated": "2026-12-08",
-  "count": 8,
+  "generated": "2026-12-09",
+  "count": 1,
   "ips": [
     {
-      "ip": "188.114.97.3",
-      "count": 11,
-      "country": "",
-      "domains": [
-        "aimvision.sbs",
-        "ascension-cni-services.sbs",
-        "blackshark.sbs",
-        "creative-media-holdings-group.buzz",
-        "foreign-birds-media.buzz",
-        "manadotop.cfd",
-        "managed-by-me-consulting.sbs",
-        "mythic-grading-collectibles.cfd",
-        "nhvzqs.sbs",
-        "smartscale-strategies.sbs",
-        "velorin-design.cfd"
-      ]
-    },
-    {
-      "ip": "45.205.5.48",
-      "count": 11,
-      "country": "SC",
-      "domains": [
-        "pgaom.sbs",
-        "pgfas.sbs",
-        "pggvq.sbs",
-        "pgncg.sbs",
-        "pgrjv.sbs",
-        "pgrxx.sbs",
-        "pgsnp.sbs",
-        "pgtus.sbs",
-        "pgwsh.sbs",
-        "pgygd.sbs",
-        "pgypl.sbs"
-      ]
-    },
-    {
-      "ip": "154.26.221.58",
-      "count": 10,
-      "country": "US",
-      "domains": [
-        "pgbvk.sbs",
-        "pgfbx.sbs",
-        "pgicr.sbs",
-        "pgine.sbs",
-        "pgjkx.sbs",
-        "pgpwm.sbs",
-        "pgsjy.sbs",
-        "pgspi.sbs",
-        "pgxnd.sbs",
-        "pgyfi.sbs"
-      ]
-    },
-    {
-      "ip": "45.205.5.47",
-      "count": 9,
-      "country": "SC",
-      "domains": [
-        "17147.qpon",
-        "29647.sbs",
-        "38346.sbs",
-        "49777.sbs",
-        "55114.sbs",
-        "69823.sbs",
-        "81179.qpon",
-        "fzjss.sbs",
-        "pgmhk.sbs"
-      ]
-    },
-    {
-      "ip": "188.114.96.3",
-      "count": 7,
-      "country": "",
-      "domains": [
-        "archive-anonymous-style.cfd",
-        "ksb-intaxfufjhhj.cfd",
-        "medusa-jewellery-boutique.cfd",
-        "pathuplift.sbs",
-        "pretty-dose-skin.cfd",
-        "supportis-care-services.sbs",
-        "tyche-caeli-style.cfd"
-      ]
-    },
-    {
-      "ip": "172.247.67.250",
-      "count": 6,
-      "country": "US",
-      "domains": [
-        "ehkuailian.sbs",
-        "ekkuailian.cfd",
-        "jtkuailian.sbs",
-        "owkuailian.cfd",
-        "pukuailian.sbs",
-        "sxkuailian.cfd"
-      ]
-    },
-    {
-      "ip": "207.207.210.229",
-      "count": 3,
-      "country": "US",
-      "domains": [
-        "beyondthe.buzz",
-        "joplingagne.buzz",
-        "metwally.icu"
-      ]
-    },
-    {
       "ip": "207.207.210.107",
-      "count": 3,
+      "count": 5,
       "country": "US",
       "domains": [
-        "exotiktv.cyou",
-        "julessbss.sbs",
-        "movie4k-to.cfd"
+        "asfeingares.sbs",
+        "cadeco.buzz",
+        "christmasgames.cyou",
+        "viacade.buzz",
+        "vivacad.buzz"
       ]
     }
   ]

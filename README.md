@@ -37,7 +37,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-08`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-09`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -61,7 +61,7 @@ They were meant to be <i>counted.</i><br/>
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
 | `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
-| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 1 | — | $467,654 |
+| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 0 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
 
@@ -70,21 +70,21 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         27 (51.9%)
-SC  █████████████░░░░░         20 (38.5%)
-DE  ██░░░░░░░░░░░░░░░░          4 (7.7%)
-AU  ░░░░░░░░░░░░░░░░░░          1 (1.9%)
+US  ██████████████████          8 (66.7%)
+HK  ████░░░░░░░░░░░░░░          2 (16.7%)
+DE  ██░░░░░░░░░░░░░░░░          1 (8.3%)
+CA  ██░░░░░░░░░░░░░░░░          1 (8.3%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-08` | 22,261 | **1.0×** |
+| `2026-12-09` | 18,174 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (83)` &middot; `hop (32)` &middot; `portal (30)` &middot; `crypto (19)` &middot; `secure (15)` &middot; `service (15)` &middot; `sui (12)` &middot; `tron (12)` &middot; `gmx (12)` &middot; `eos (11)` &middot; `maple (11)` &middot; `official (11)` &middot; `wise (11)` &middot; `neo (11)` &middot; `account (11)`
+`dia (30)` &middot; `hop (15)` &middot; `neo (9)` &middot; `support (8)` &middot; `tron (8)` &middot; `near (8)` &middot; `aura (7)` &middot; `sui (6)` &middot; `lido (6)` &middot; `portal (6)` &middot; `quest (5)` &middot; `bonus (5)` &middot; `eos (5)` &middot; `auth (4)` &middot; `apple (4)`
 
 ### 📥 Download Threat Intelligence
 
