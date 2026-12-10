@@ -822,6 +822,13 @@
       "revenue_wholesale": 18893.2,
       "icann_fees": 4543.5,
       "path": "data/new/2026/12/2026-12-09.txt"
+    },
+    {
+      "date": "2026-12-10",
+      "count": 18174,
+      "revenue_wholesale": 18893.2,
+      "icann_fees": 4543.5,
+      "path": "data/new/2026/12/2026-12-10.txt"
     }
   ],
   "total_domains": 4634540,
@@ -942,7 +949,7 @@
   "fresh_pct": 100.0,
   "burst_days": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "count": 18174,
       "x_avg": 1.0
     }
@@ -951,33 +958,33 @@
     "dia": 30,
     "hop": 15,
     "neo": 9,
-    "support": 8,
     "tron": 8,
     "near": 8,
+    "support": 8,
     "aura": 7,
+    "portal": 6,
     "sui": 6,
     "lido": 6,
-    "portal": 6,
+    "eos": 5,
     "quest": 5,
     "bonus": 5,
-    "eos": 5,
-    "auth": 4,
     "apple": 4,
-    "confirm": 4,
-    "drop": 4,
     "fund": 4,
-    "iron": 4,
-    "maple": 4,
-    "earn": 4,
     "nft": 4,
+    "iron": 4,
     "gmx": 4,
-    "service": 4,
     "invite": 4,
-    "ally": 3,
-    "phantom": 3,
+    "maple": 4,
+    "confirm": 4,
+    "auth": 4,
+    "service": 4,
+    "drop": 4,
+    "earn": 4,
+    "okx": 3,
     "secure": 3,
-    "official": 3,
-    "gift": 3
+    "update": 3,
+    "gift": 3,
+    "phantom": 3
   },
   "unranked_pct": 100.0,
   "ranked_count": 0,
@@ -986,5 +993,5 @@
   "legit_count": 0,
   "serial_email_count": 0,
   "legit_ratio_pct": 0.0,
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-10"
 }

@@ -37,7 +37,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-09`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-10`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -80,11 +80,11 @@ CA  ██░░░░░░░░░░░░░░░░          1 (8.3%)
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-09` | 18,174 | **1.0×** |
+| `2026-12-10` | 18,174 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (30)` &middot; `hop (15)` &middot; `neo (9)` &middot; `support (8)` &middot; `tron (8)` &middot; `near (8)` &middot; `aura (7)` &middot; `sui (6)` &middot; `lido (6)` &middot; `portal (6)` &middot; `quest (5)` &middot; `bonus (5)` &middot; `eos (5)` &middot; `auth (4)` &middot; `apple (4)`
+`dia (30)` &middot; `hop (15)` &middot; `neo (9)` &middot; `tron (8)` &middot; `near (8)` &middot; `support (8)` &middot; `aura (7)` &middot; `portal (6)` &middot; `sui (6)` &middot; `lido (6)` &middot; `eos (5)` &middot; `quest (5)` &middot; `bonus (5)` &middot; `apple (4)` &middot; `fund (4)`
 
 ### 📥 Download Threat Intelligence
 
