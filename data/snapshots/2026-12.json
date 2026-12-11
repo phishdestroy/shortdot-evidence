@@ -1,12 +1,12 @@
 {
   "month": "2026-12",
-  "generated": "2026-12-10",
-  "total_domains": 18174,
-  "total_rev_retail": 336819.76,
-  "total_rev_wholesale": 18893.2,
-  "total_icann_fees": 185143.5,
+  "generated": "2026-12-11",
+  "total_domains": 8056,
+  "total_rev_retail": 134938.94,
+  "total_rev_wholesale": 12913.25,
+  "total_icann_fees": 182614.0,
   "avg_reg_days": 365,
-  "deployment_rate": 0.1,
+  "deployment_rate": 0.4,
   "fresh_pct": 100.0,
   "unranked_pct": 100.0,
   "correlation_pct": 0.0,
@@ -14,11 +14,11 @@
   "legit_count": 0,
   "tld_stats": {
     "icu": {
-      "count": 2178,
+      "count": 1003,
       "deployed": 0,
-      "no_ip": 2178,
+      "no_ip": 1003,
       "deploy_rate": 0.0,
-      "revenue": 1415.7,
+      "revenue": 651.95,
       "price": 0.65
     },
     "bond": {
@@ -30,43 +30,43 @@
       "price": 6.5
     },
     "cyou": {
-      "count": 1083,
-      "deployed": 2,
-      "no_ip": 1081,
-      "deploy_rate": 0.2,
-      "revenue": 703.95,
+      "count": 2011,
+      "deployed": 1,
+      "no_ip": 2010,
+      "deploy_rate": 0.0,
+      "revenue": 1307.15,
       "price": 0.65
     },
     "sbs": {
-      "count": 6653,
-      "deployed": 7,
-      "no_ip": 6646,
-      "deploy_rate": 0.1,
-      "revenue": 4324.45,
+      "count": 1459,
+      "deployed": 10,
+      "no_ip": 1449,
+      "deploy_rate": 0.7,
+      "revenue": 948.35,
       "price": 0.65
     },
     "cfd": {
-      "count": 6444,
-      "deployed": 4,
-      "no_ip": 6440,
-      "deploy_rate": 0.1,
-      "revenue": 4188.6,
+      "count": 1532,
+      "deployed": 3,
+      "no_ip": 1529,
+      "deploy_rate": 0.2,
+      "revenue": 995.8,
       "price": 0.65
     },
     "buzz": {
-      "count": 1078,
-      "deployed": 5,
-      "no_ip": 1073,
-      "deploy_rate": 0.5,
-      "revenue": 3503.5,
+      "count": 1294,
+      "deployed": 18,
+      "no_ip": 1276,
+      "deploy_rate": 1.4,
+      "revenue": 4205.5,
       "price": 3.25
     },
     "qpon": {
-      "count": 10,
-      "deployed": 0,
-      "no_ip": 10,
-      "deploy_rate": 0.0,
-      "revenue": 25.0,
+      "count": 29,
+      "deployed": 2,
+      "no_ip": 27,
+      "deploy_rate": 6.9,
+      "revenue": 72.5,
       "price": 2.5
     }
   }

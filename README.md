@@ -37,7 +37,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-10`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-11`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -70,21 +70,22 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████          8 (66.7%)
-HK  ████░░░░░░░░░░░░░░          2 (16.7%)
-DE  ██░░░░░░░░░░░░░░░░          1 (8.3%)
-CA  ██░░░░░░░░░░░░░░░░          1 (8.3%)
+US  ██████████████████         13 (61.9%)
+BR  █████░░░░░░░░░░░░░          4 (19.0%)
+DE  ██░░░░░░░░░░░░░░░░          2 (9.5%)
+IS  █░░░░░░░░░░░░░░░░░          1 (4.8%)
+RU  █░░░░░░░░░░░░░░░░░          1 (4.8%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-10` | 18,174 | **1.0×** |
+| `2026-12-11` | 8,056 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (30)` &middot; `hop (15)` &middot; `neo (9)` &middot; `tron (8)` &middot; `near (8)` &middot; `support (8)` &middot; `aura (7)` &middot; `portal (6)` &middot; `sui (6)` &middot; `lido (6)` &middot; `eos (5)` &middot; `quest (5)` &middot; `bonus (5)` &middot; `apple (4)` &middot; `fund (4)`
+`dapp (34)` &middot; `dia (32)` &middot; `sui (21)` &middot; `hop (19)` &middot; `crypto (16)` &middot; `gaming (15)` &middot; `official (9)` &middot; `maple (9)` &middot; `service (8)` &middot; `capital (6)` &middot; `neo (6)` &middot; `eos (6)` &middot; `reward (6)` &middot; `ondo (6)` &middot; `aura (5)`
 
 ### 📥 Download Threat Intelligence
 
