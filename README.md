@@ -70,20 +70,23 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         19 (90.5%)
-DE  ░░░░░░░░░░░░░░░░░░          1 (4.8%)
-GB  ░░░░░░░░░░░░░░░░░░          1 (4.8%)
+US  ██████████████████         24 (75.0%)
+HK  ██░░░░░░░░░░░░░░░░          3 (9.4%)
+RU  █░░░░░░░░░░░░░░░░░          2 (6.2%)
+JP  ░░░░░░░░░░░░░░░░░░          1 (3.1%)
+DE  ░░░░░░░░░░░░░░░░░░          1 (3.1%)
+GB  ░░░░░░░░░░░░░░░░░░          1 (3.1%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-12` | 14,748 | **1.0×** |
+| `2026-12-12` | 24,488 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`sui (50)` &middot; `dia (43)` &middot; `hop (24)` &middot; `bonus (18)` &middot; `maple (14)` &middot; `ledger (14)` &middot; `bank (10)` &middot; `service (10)` &middot; `wallet (9)` &middot; `official (8)` &middot; `earn (7)` &middot; `account (7)` &middot; `atrix (6)` &middot; `update (6)` &middot; `support (6)`
+`dia (99)` &middot; `sui (55)` &middot; `hop (39)` &middot; `fund (22)` &middot; `bonus (22)` &middot; `service (19)` &middot; `maple (17)` &middot; `invest (16)` &middot; `portal (16)` &middot; `eos (14)` &middot; `bank (14)` &middot; `ledger (14)` &middot; `tron (14)` &middot; `support (14)` &middot; `official (12)`
 
 ### 📥 Download Threat Intelligence
 
