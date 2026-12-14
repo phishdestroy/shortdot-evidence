@@ -37,7 +37,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-12`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-14`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -70,23 +70,18 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         24 (75.0%)
-HK  ██░░░░░░░░░░░░░░░░          3 (9.4%)
-RU  █░░░░░░░░░░░░░░░░░          2 (6.2%)
-JP  ░░░░░░░░░░░░░░░░░░          1 (3.1%)
-DE  ░░░░░░░░░░░░░░░░░░          1 (3.1%)
-GB  ░░░░░░░░░░░░░░░░░░          1 (3.1%)
+US  ██████████████████         21 (100.0%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-12` | 24,488 | **1.0×** |
+| `2026-12-14` | 8,489 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (99)` &middot; `sui (55)` &middot; `hop (39)` &middot; `fund (22)` &middot; `bonus (22)` &middot; `service (19)` &middot; `maple (17)` &middot; `invest (16)` &middot; `portal (16)` &middot; `eos (14)` &middot; `bank (14)` &middot; `ledger (14)` &middot; `tron (14)` &middot; `support (14)` &middot; `official (12)`
+`dia (36)` &middot; `invite (21)` &middot; `hop (12)` &middot; `tron (10)` &middot; `tiktok (8)` &middot; `maple (7)` &middot; `eos (6)` &middot; `drop (6)` &middot; `shiba (5)` &middot; `changenow (5)` &middot; `aura (5)` &middot; `bofa (5)` &middot; `wise (5)` &middot; `sui (4)` &middot; `gmx (4)`
 
 ### 📥 Download Threat Intelligence
 
