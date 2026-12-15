@@ -850,6 +850,13 @@
       "revenue_wholesale": 12053.35,
       "icann_fees": 2122.25,
       "path": "data/new/2026/12/2026-12-14.txt"
+    },
+    {
+      "date": "2026-12-15",
+      "count": 8489,
+      "revenue_wholesale": 12053.35,
+      "icann_fees": 2122.25,
+      "path": "data/new/2026/12/2026-12-15.txt"
     }
   ],
   "total_domains": 4634540,
@@ -970,7 +977,7 @@
   "fresh_pct": 100.0,
   "burst_days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "count": 8489,
       "x_avg": 1.0
     }
@@ -982,30 +989,30 @@
     "tron": 10,
     "tiktok": 8,
     "maple": 7,
-    "eos": 6,
     "drop": 6,
-    "shiba": 5,
-    "changenow": 5,
+    "eos": 6,
     "aura": 5,
-    "bofa": 5,
     "wise": 5,
+    "shiba": 5,
+    "bofa": 5,
+    "changenow": 5,
+    "support": 4,
     "sui": 4,
     "gmx": 4,
-    "bonus": 4,
-    "support": 4,
-    "portal": 4,
     "drift": 4,
-    "skin": 4,
     "flint": 4,
+    "skin": 4,
+    "portal": 4,
+    "bonus": 4,
+    "service": 3,
+    "login": 3,
+    "apple": 3,
+    "official": 3,
     "iron": 3,
     "plume": 3,
-    "apple": 3,
-    "service": 3,
-    "official": 3,
     "bnb": 3,
-    "login": 3,
-    "neo": 2,
-    "crypto": 2
+    "crypto": 2,
+    "capital": 2
   },
   "unranked_pct": 100.0,
   "ranked_count": 0,
@@ -1014,5 +1021,5 @@
   "legit_count": 0,
   "serial_email_count": 0,
   "legit_ratio_pct": 0.0,
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-15"
 }

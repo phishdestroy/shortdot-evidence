@@ -37,7 +37,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-14`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-15`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -77,11 +77,11 @@ US  ██████████████████         21 (100.0%)
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-14` | 8,489 | **1.0×** |
+| `2026-12-15` | 8,489 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (36)` &middot; `invite (21)` &middot; `hop (12)` &middot; `tron (10)` &middot; `tiktok (8)` &middot; `maple (7)` &middot; `eos (6)` &middot; `drop (6)` &middot; `shiba (5)` &middot; `changenow (5)` &middot; `aura (5)` &middot; `bofa (5)` &middot; `wise (5)` &middot; `sui (4)` &middot; `gmx (4)`
+`dia (36)` &middot; `invite (21)` &middot; `hop (12)` &middot; `tron (10)` &middot; `tiktok (8)` &middot; `maple (7)` &middot; `drop (6)` &middot; `eos (6)` &middot; `aura (5)` &middot; `wise (5)` &middot; `shiba (5)` &middot; `bofa (5)` &middot; `changenow (5)` &middot; `support (4)` &middot; `sui (4)`
 
 ### 📥 Download Threat Intelligence
 
