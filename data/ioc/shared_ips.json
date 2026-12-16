@@ -1,40 +1,39 @@
 {
-  "generated": "2026-12-15",
-  "count": 2,
+  "generated": "2026-12-16",
+  "count": 3,
   "ips": [
     {
-      "ip": "207.207.210.229",
-      "count": 11,
+      "ip": "207.207.210.107",
+      "count": 7,
       "country": "US",
       "domains": [
-        "bdsmtubegalore.buzz",
-        "collaboratebuzz.sbs",
-        "crosstraffic.sbs",
-        "ipv4.icu",
-        "lordfilmknees.cfd",
-        "noisypager.buzz",
-        "noisyswarm.buzz",
-        "pebblelab.sbs",
-        "quietstatic.buzz",
-        "stylecrafter.cfd",
-        "thelighthouse.buzz"
+        "motif.buzz",
+        "pencintaultra.cyou",
+        "saas-fee.cyou",
+        "schoolcourier.buzz",
+        "screaming.buzz",
+        "siarnpark.cfd",
+        "ultradihati.cyou"
       ]
     },
     {
-      "ip": "207.207.210.107",
-      "count": 10,
-      "country": "US",
+      "ip": "188.114.97.3",
+      "count": 3,
+      "country": "",
       "domains": [
-        "designblend.cfd",
-        "iukhiukh.buzz",
-        "pebblequeue.sbs",
-        "riskmuffin.cfd",
-        "routechatter.buzz",
-        "svn.icu",
-        "swarmai.buzz",
-        "syncwise.sbs",
-        "weavelink.cfd",
-        "yotoo.cyou"
+        "angelporno.buzz",
+        "siarnpark.cyou",
+        "t7iif.cyou"
+      ]
+    },
+    {
+      "ip": "188.114.96.3",
+      "count": 3,
+      "country": "",
+      "domains": [
+        "i3sbn.cyou",
+        "j8hnn.cyou",
+        "promo-autostrada.cfd"
       ]
     }
   ]
