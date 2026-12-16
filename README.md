@@ -1,12 +1,14 @@
 <div align="center">
-<img src="docs/assets/banner.gif" width="100%"/>
+<img src="docs/assets/banner.gif" width="100%" alt="ShortDot registry abuse investigation banner — PhishDestroy"/>
 </div>
+
+# ShortDot Registry Abuse Investigation — .bond, .icu, .sbs, .cyou, .cfd, .buzz, .qpon
 
 <h3 align="center">7 zones. 6.2 million domains. Zero verified legitimate businesses.<br/>We enumerated every single one.</h3>
 
 <p align="center">
-<b>ShortDot SA (Luxembourg)</b> — a registry operator that charges ICANN $1.74M/year in fees<br/>
-while its zones host 51,985 brand-impersonation domains targeting Chase, Binance, MetaMask, Ledger.<br/>
+<b>ShortDot SA (Luxembourg)</b> — a registry operator that pays ICANN $1.74M/year in fees<br/>
+while its zones host 51,985 brand-impersonation domains targeting Chase, Binance, MetaMask and Ledger.<br/>
 70.4% of all registered domains carry no DNS records. They were never meant to be used.<br/>
 They were meant to be <i>counted.</i><br/>
 <b>This repository counts them back.</b>
@@ -24,7 +26,7 @@ They were meant to be <i>counted.</i><br/>
 <br/>
 
 <p align="center">
-<a href="https://www.iana.org/assignments/tld-review/"><img src="https://img.shields.io/badge/IANA-ShortDot_SA-6ea8d7?style=for-the-badge&amp;labelColor=0c1018" alt="IANA Registry" /></a>
+<a href="https://www.iana.org/domains/root/db/bond.html"><img src="https://img.shields.io/badge/IANA-ShortDot_SA-6ea8d7?style=for-the-badge&amp;labelColor=0c1018" alt="IANA Registry" /></a>
 <a href="https://www.first.org/tlp/"><img src="https://img.shields.io/badge/TLP-CLEAR-3fb950?style=for-the-badge&amp;labelColor=0c1018" alt="TLP CLEAR" /></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c0a060?style=for-the-badge&amp;labelColor=0c1018" alt="License MIT" /></a>
 <a href="https://github.com/phishdestroy/shortdot-evidence/actions"><img src="https://img.shields.io/badge/data-auto--updated_daily-8b5cf6?style=for-the-badge&amp;labelColor=0c1018" alt="Auto-updated" /></a>
@@ -189,7 +191,7 @@ ES  █░░░░░░░░░░░░░░░░░          1 (7.1%)
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 
 <details>
-<summary><img src="assets/readme-polish/section-01.svg" width="26" height="24" alt="0" />&nbsp; <strong>Special Dedication to NameSilo</strong></summary>
+<summary><img src="assets/readme-polish/section-01.svg" width="26" height="24" alt="Section 0" />&nbsp; <strong>Special Dedication to NameSilo</strong></summary>
 
 ## 0 · Special Dedication to NameSilo
 
@@ -227,7 +229,7 @@ The result: **millions of tracked domains, 70.4% with no IP recorded in the inve
 
 
 <details>
-<summary><img src="assets/readme-polish/section-02.svg" width="26" height="24" alt="1" />&nbsp; <strong>Background</strong></summary>
+<summary><img src="assets/readme-polish/section-02.svg" width="26" height="24" alt="Section 1" />&nbsp; <strong>Background</strong></summary>
 
 ## 1 · Background
 
@@ -241,7 +243,7 @@ ShortDot's own marketing claims the zones are for *"businesses, creators, and co
 
 
 <details>
-<summary><img src="assets/readme-polish/section-03.svg" width="26" height="24" alt="2" />&nbsp; <strong>Subject: ShortDot SA</strong></summary>
+<summary><img src="assets/readme-polish/section-03.svg" width="26" height="24" alt="Section 2" />&nbsp; <strong>Subject: ShortDot SA</strong></summary>
 
 ## 2 · Subject: ShortDot SA
 
@@ -268,7 +270,7 @@ ShortDot operates through three subsidiaries: **Nicky** (domain services), **Web
 
 | Name | ShortDot role | Other simultaneous roles | Structural conflict |
 |---|---|---|---|
-| **Lars Jensen** | Co-Founder & CEO | IANA admin contact for .icu and .bond · **Chairman of NameBlock AS** (brreg confirmed, sole signing authority) | CEO of ShortDot = Chairman of NameBlock — same person controls registry creating the threat and company selling protection from it |
+| **Lars Jensen** | Co-Founder & CEO | IANA admin contact for .icu and .bond · **Chairman of NameBlock AS** (brreg confirmed, sole signing authority) | CEO of ShortDot = Chairman of NameBlock — the same person controls the registry creating the threat and the company selling protection from it |
 | **Kevin Kopas** | Co-Founder & COO | SVP of Biz Dev + **Board Member at NameBlock** (Nov 2022–present) | ShortDot's operations chief sits on the board of the company that sells "protection" against ShortDot zone threats |
 | **Michael Riedl** | Co-Founder & Chairman | **CEO of Team Internet Group plc** (formerly CentralNic) — ShortDot's technical registry backend | Chairman of the registry client = CEO of its own backend service vendor |
 | **Christian Tecar** | Co-Founder & Board Member | CEO of GlobeHosting / GlobeSSL (Romania-based hosting) | Hosting infrastructure operator on the registry board |
@@ -281,7 +283,7 @@ Michael Riedl sits simultaneously as:
 
 CentralNic/Team Internet processes every registration event across ShortDot's 6.2 million domains. Contract terms, pricing, and service levels between ShortDot and Team Internet are negotiated by parties sharing a chairman/CEO. No arm's-length relationship exists.
 
-**Disclosed — but title downgraded.** Team Internet's annual reports (2022, 2023, 2024) do disclose ShortDot SA as a related-party transaction — quantified at USD 1.3M (2022), USD 3.2M (2023, later restated to USD 308K), USD 573K (2024). Every instance describes Riedl's ShortDot role as *"Director and Shareholder"* — not Chairman. His board biography in all three annual reports contains no mention of ShortDot SA. Riedl's own website describes him as "Chair" of a "leading new top-level domain registry." Under UK AIM Rule 13, related-party disclosures must describe the **nature** of the relationship — Chairman of a counterparty is a materially different governance position than a passive directorship. Full analysis: [`case/FOUNDERS.md`](case/FOUNDERS.md)
+**Disclosed — but title downgraded.** Team Internet's annual reports (2022, 2023, 2024) do disclose ShortDot SA as a related-party transaction — quantified at USD 1.3M (2022), USD 3.2M (2023, later restated to USD 308K), USD 573K (2024). Every instance describes Riedl's ShortDot role as *"Director and Shareholder"* — not Chairman. His board biography in all three annual reports contains no mention of ShortDot SA. Riedl's own website describes him as "Chair" of a "leading new top-level domain registry." Under UK AIM Rule 13, related-party disclosures must describe the **nature** of the relationship — Chairman of a counterparty is a materially different governance position from a passive directorship. Full analysis: [`case/FOUNDERS.md`](case/FOUNDERS.md)
 
 ### The Kopas Conflict — Zone Operator on the Brand Protection Board
 
@@ -301,7 +303,7 @@ ShortDot also publicly lists brand protection companies **BrandShelter, BrandMa,
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 
 <details>
-<summary><img src="assets/readme-polish/section-04.svg" width="26" height="24" alt="3" />&nbsp; <strong>The Seven Zones</strong></summary>
+<summary><img src="assets/readme-polish/section-04.svg" width="26" height="24" alt="Section 3" />&nbsp; <strong>The Seven Zones</strong></summary>
 
 ## 3 · The Seven Zones
 
@@ -341,7 +343,7 @@ Premium pricing (~$9.99 retail). Marketed to financial services and "trusted bra
 
 Acquired April 2024 from Australian SBS Corporation (via IANA transfer). Previously associated with the Australian public broadcaster.
 
-**Reality:** After ShortDot acquisition, registration volume spiked anomalously. The overwhelming majority of active .sbs domains serve phishing pages, fake shops, or remain permanently parked. **NameSilo concentration in .sbs is 55× above market expectation** — coinciding exactly with the acquisition date.
+**Reality:** After the ShortDot acquisition, registration volume spiked anomalously. The overwhelming majority of active .sbs domains serve phishing pages, fake shops, or remain permanently parked. **NameSilo concentration in .sbs is 55× above market expectation** — coinciding exactly with the acquisition date.
 
 </details>
 
@@ -379,7 +381,7 @@ Marketed as a coupon/discount TLD. Extremely low wholesale pricing.
 
 
 <details>
-<summary><img src="assets/readme-polish/section-05.svg" width="26" height="24" alt="4" />&nbsp; <strong>Methodology</strong></summary>
+<summary><img src="assets/readme-polish/section-05.svg" width="26" height="24" alt="Section 4" />&nbsp; <strong>Methodology</strong></summary>
 
 ## 4 · Methodology
 
@@ -421,7 +423,7 @@ All domains in ShortDot's seven zones are enumerated daily from ICANN gTLD zone 
 - **URLhaus** (abuse.ch) — active malware distribution URLs
 - **PhishTank** — verified phishing submissions
 - **mitchellkrogza/Phishing.Database** — 300K+ active phishing domains (daily)
-- **Spam404 lists** — spam/phishing domain blacklist
+- **Spam404 lists** — spam/phishing domain blocklist
 - **davidonzo/Threat-Intel** — Italian CERT-style feed
 - **hagezi dns-blocklists** — multi-source aggregation (pro tier)
 - **GlobalAntiScam.org** — scam domain blocklist
@@ -439,7 +441,7 @@ All domains in ShortDot's seven zones are enumerated daily from ICANN gTLD zone 
 
 
 <details>
-<summary><img src="assets/readme-polish/section-06.svg" width="26" height="24" alt="5" />&nbsp; <strong>Show Me One Legitimate Business</strong></summary>
+<summary><img src="assets/readme-polish/section-06.svg" width="26" height="24" alt="Section 5" />&nbsp; <strong>Show Me One Legitimate Business</strong></summary>
 
 ## 5 · Show Me One Legitimate Business
 
@@ -497,7 +499,7 @@ The brands appear as **victims**, not operators. The legitimacy challenge is liv
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 
 <details>
-<summary><img src="assets/readme-polish/section-07.svg" width="26" height="24" alt="6" />&nbsp; <strong>Follow the Money</strong></summary>
+<summary><img src="assets/readme-polish/section-07.svg" width="26" height="24" alt="Section 6" />&nbsp; <strong>Follow the Money</strong></summary>
 
 ## 6 · Follow the Money
 
@@ -566,7 +568,7 @@ High-volume phantom registrations through a named partner registrar are consiste
 
 
 <details>
-<summary><img src="assets/readme-polish/section-08.svg" width="26" height="24" alt="7" />&nbsp; <strong>The &quot;Private Infrastructure&quot; Myth</strong></summary>
+<summary><img src="assets/readme-polish/section-08.svg" width="26" height="24" alt="Section 7" />&nbsp; <strong>The &quot;Private Infrastructure&quot; Myth</strong></summary>
 
 ## 7 · The "Private Infrastructure" Myth
 
@@ -590,7 +592,7 @@ A common defense for massive volumes of phantom registrations is that they serve
 
 
 <details>
-<summary><img src="assets/readme-polish/section-09.svg" width="26" height="24" alt="8" />&nbsp; <strong>NameBlock — Structural Conflict of Interest</strong></summary>
+<summary><img src="assets/readme-polish/section-09.svg" width="26" height="24" alt="Section 8" />&nbsp; <strong>NameBlock — Structural Conflict of Interest</strong></summary>
 
 ## 8 · NameBlock — Structural Conflict of Interest
 
@@ -633,7 +635,7 @@ Both profit from the same threat they created.
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 
 <details>
-<summary><img src="assets/readme-polish/section-10.svg" width="26" height="24" alt="9" />&nbsp; <strong>Findings</strong></summary>
+<summary><img src="assets/readme-polish/section-10.svg" width="26" height="24" alt="Section 9" />&nbsp; <strong>Findings</strong></summary>
 
 ## 9 · Findings
 
@@ -658,7 +660,7 @@ Both profit from the same threat they created.
 
 
 <details>
-<summary><img src="assets/readme-polish/section-11.svg" width="26" height="24" alt="10" />&nbsp; <strong>Timeline of Acquisitions</strong></summary>
+<summary><img src="assets/readme-polish/section-11.svg" width="26" height="24" alt="Section 10" />&nbsp; <strong>Timeline of Acquisitions</strong></summary>
 
 ## 10 · Timeline of Acquisitions
 
@@ -678,7 +680,7 @@ Both profit from the same threat they created.
 
 
 <details>
-<summary><img src="assets/readme-polish/section-12.svg" width="26" height="24" alt="11" />&nbsp; <strong>Enforcement Posture</strong></summary>
+<summary><img src="assets/readme-polish/section-12.svg" width="26" height="24" alt="Section 11" />&nbsp; <strong>Enforcement Posture</strong></summary>
 
 ## 11 · Enforcement Posture
 
@@ -703,9 +705,9 @@ This evidence package is suitable for:
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 
 <details>
-<summary><img src="assets/readme-polish/section-13.svg" width="34" height="24" alt="11.1" />&nbsp; <strong>The Freenom Legacy vs. The ShortDot Reality</strong></summary>
+<summary><img src="assets/readme-polish/section-13.svg" width="34" height="24" alt="Section 11.1" />&nbsp; <strong>The Freenom Legacy vs. the ShortDot Reality</strong></summary>
 
-## 11.1 · The Freenom Legacy vs. The ShortDot Reality
+## 11.1 · The Freenom Legacy vs. the ShortDot Reality
 
 <details>
 <summary><b>The "free domains" excuse vs. charging per-domain — click to expand</b></summary>
@@ -728,9 +730,9 @@ The financial accountability argument is straightforward: when a registry charge
 
 
 <details>
-<summary><img src="assets/readme-polish/section-14.svg" width="34" height="24" alt="11.2" />&nbsp; <strong>The &quot;Gambling &amp; Affiliate&quot; Defense and The Illusion of Growth</strong></summary>
+<summary><img src="assets/readme-polish/section-14.svg" width="34" height="24" alt="Section 11.2" />&nbsp; <strong>The &quot;Gambling &amp; Affiliate&quot; Defense and the Illusion of Growth</strong></summary>
 
-## 11.2 · The "Gambling & Affiliate" Defense and The Illusion of Growth
+## 11.2 · The "Gambling & Affiliate" Defense and the Illusion of Growth
 
 <details>
 <summary><b>Why the "regional affiliates" defense is structurally dishonest — click to expand</b></summary>
@@ -744,11 +746,11 @@ Legitimate businesses — even in high-risk industries like gambling (e.g., Stak
 
 When NameSilo sells these domains in bulk, they are not supporting legitimate affiliates. They are actively arming operators whose sole purpose is to bypass sovereign legal blocks (such as financial or gambling regulations in Turkey, Indonesia, and elsewhere). This is not a jurisdiction where ignoring foreign law is standard practice. You cannot violate the financial regulations of Indonesia or Turkey simply because such practices may be tolerated elsewhere. A globally accredited registrar operating under ICANN contract has no such exemption. Aggressively supplying infrastructure to circumvent the laws of other nations — and systematically ignoring the resulting abuse reports — is not a neutral business practice. It is complicity. Governments do not implement legal blocks just so a registrar can sell thousands of disposable mirror domains and claim plausible deniability.
 
-### The Financial Instrument: Metric Padding for the Canadian Exchange
+### The Financial Instrument: Metric Padding for the Canadian Securities Exchange
 
 What ShortDot actually provides to NameSilo is not a legitimate internet product; it is a **financial instrument**.
 
-It is a mechanism to demonstrate hyper-growth, record registration volumes, and "super-profits" to investors, notably in their filings for the Canadian stock exchange. It is fascinating how a company operating with a 2008-era administrative interface suddenly demonstrates exponential volume growth. The math behind the heavily discounted bulk sales is designed for one purpose: to inflate quarterly reports. (Cross-reference the exact domain counts against their claimed revenue in our [NameSilo investigation repository](https://github.com/phishdestroy/namesilo-evidence).)
+It is a mechanism to demonstrate hyper-growth, record registration volumes, and "super-profits" to investors, notably in its filings with the Canadian Securities Exchange. It is fascinating how a company operating with a 2008-era administrative interface suddenly demonstrates exponential volume growth. The math behind the heavily discounted bulk sales is designed for one purpose: to inflate quarterly reports. (Cross-reference the exact domain counts against their claimed revenue in our [NameSilo investigation repository](https://github.com/phishdestroy/namesilo-evidence).)
 
 ### The Regulatory Void
 
@@ -764,7 +766,7 @@ Ultimately, the ShortDot–NameSilo partnership has contributed absolutely nothi
 
 
 <details>
-<summary><img src="assets/readme-polish/section-15.svg" width="34" height="24" alt="11.3" />&nbsp; <strong>Criminal Infrastructure Record</strong></summary>
+<summary><img src="assets/readme-polish/section-15.svg" width="34" height="24" alt="Section 11.3" />&nbsp; <strong>Criminal Infrastructure Record</strong></summary>
 
 ## 11.3 · Criminal Infrastructure Record
 
@@ -778,7 +780,7 @@ Ultimately, the ShortDot–NameSilo partnership has contributed absolutely nothi
 
 ### Convicted: LabHost PhaaS — ShortDot Domains in FBI Criminal Evidence
 
-In April 2024, a coordinated operation across 19 countries dismantled **LabHost** — a phishing-as-a-service platform. Mastermind **Zak Coyne** was sentenced to **8.5 years imprisonment** at Manchester Crown Court (14 April 2025). The FBI published the full list of 42,515 phishing domains from the platform's backend.
+In April 2024, a coordinated operation across 19 countries dismantled **LabHost** — a phishing-as-a-service platform. Mastermind **Zak Coyne** was sentenced to **8.5 years' imprisonment** at Manchester Crown Court (14 April 2025). The FBI published the full list of 42,515 phishing domains from the platform's backend.
 
 **ShortDot TLDs in the FBI-published LabHost domain list:**
 
@@ -786,7 +788,7 @@ In April 2024, a coordinated operation across 19 countries dismantled **LabHost*
 |-----|---------|----------------|
 | `.icu` | 110 | Interac, RBC, CIBC, TD Bank, Volksbank, Santander |
 | `.cfd` | 110 | RBC (~60 variants), MetaMask, Canada Post, Spotify |
-| `.sbs` | 90 | Scotiabank (~40 variants), Bell Canada, JP Morgan Chase |
+| `.sbs` | 90 | Scotiabank (~40 variants), Bell Canada, JPMorgan Chase |
 | `.buzz` | 19 | Canada Post, CIBC, Interac, Netflix |
 | `.cyou` | 8 | Interac, Canada Revenue Agency, Australian services |
 | `.bond` | 5 | Mixed |
@@ -826,7 +828,7 @@ A single unidentified threat actor ("Revolver Rabbit") registered **500,000+ `.b
 | `.bond` domains maliciously registered (not compromised) | **100%** (79,690 / 79,875) | Interisle 2025 |
 | `.bond` phishing score vs. `.com` | **59×** more abusive per domain | Interisle 2025 |
 | `.cfd` domains maliciously registered | **96%** (23,219 / 24,241) | Interisle 2025 |
-| `.cfd` share of zone blacklisted by Spamhaus | **17.54%** (red flag threshold = 10%) | Spamhaus Oct 2025–Mar 2026 |
+| `.cfd` share of zone blocklisted by Spamhaus | **17.54%** (red flag threshold = 10%) | Spamhaus Oct 2025–Mar 2026 |
 | `.bond` annual domain churn rate | **98.57%** | Spamhaus Oct 2025–Mar 2026 |
 | ShortDot malicious-to-legitimate domain ratio | **2.5× more malicious than legitimate** | MADWeb 2026 (peer-reviewed) |
 | ShortDot TLDs in Interisle Top 20 abuse rankings | **5 of 7 zones, every year 2021–2025** | Interisle 2021–2025 |
@@ -839,7 +841,7 @@ New gTLDs are 11% of the domain market but generate 51% of phishing. ShortDot op
 
 ### The Experience Argument
 
-ShortDot's principals are not newcomers. Lars Jensen ran a wholesale registrar (Ascio/Speednames) from 2000. Kevin Kopas managed channel operations at PIR (which operates `.org`) and Radix Registry. Michael Riedl was CFO then CEO of CentralNic, which operates registry backends for hundreds of TLDs. Christian Tecar attended 6+ ICANN meetings as an industry stakeholder.
+ShortDot's principals are not newcomers. Lars Jensen ran a wholesale registrar (Ascio/Speednames) from 2000. Kevin Kopas managed channel operations at PIR (which operates `.org`) and Radix Registry. Michael Riedl was CFO and then CEO of CentralNic, which operates registry backends for hundreds of TLDs. Christian Tecar attended 6+ ICANN meetings as an industry stakeholder.
 
 The Interisle abuse data has been **presented at ICANN public meetings every year since 2021**, naming ShortDot zones by name. Spamhaus published an **open letter to ShortDot SA by name** ("We hope you keep .sbs clean"). ICANN sent formal correspondence in June 2026 specifically citing `.icu` and `.bond` in connection with the FBI's LabHost domain list.
 
@@ -855,7 +857,7 @@ Full case documentation: [`case/CRIMINAL_CASES.md`](case/CRIMINAL_CASES.md)
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 
 <details>
-<summary><img src="assets/readme-polish/section-16.svg" width="26" height="24" alt="12" />&nbsp; <strong>Repository Structure</strong></summary>
+<summary><img src="assets/readme-polish/section-16.svg" width="26" height="24" alt="Section 12" />&nbsp; <strong>Repository Structure</strong></summary>
 
 ## 12 · Repository Structure
 
