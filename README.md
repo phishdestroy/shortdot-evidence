@@ -61,10 +61,10 @@ They were meant to be <i>counted.</i><br/>
 |:--|--:|--:|--:|--:|--:|--:|
 | `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
-| `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 1 | — | $388,519 |
-| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 1 | — | $735,990 |
-| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 0 | — | $467,654 |
-| `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
+| `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 2 | — | $388,519 |
+| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 2 | — | $735,990 |
+| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 2 | — | $467,654 |
+| `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 1 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
 
 *Table auto-generated on each daily fetch run.*
@@ -72,21 +72,21 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         10 (71.4%)
-CA  ███░░░░░░░░░░░░░░░          2 (14.3%)
-VN  █░░░░░░░░░░░░░░░░░          1 (7.1%)
-ES  █░░░░░░░░░░░░░░░░░          1 (7.1%)
+US  ██████████████████         26 (83.9%)
+CA  ██░░░░░░░░░░░░░░░░          3 (9.7%)
+VN  ░░░░░░░░░░░░░░░░░░          1 (3.2%)
+ES  ░░░░░░░░░░░░░░░░░░          1 (3.2%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-16` | 13,909 | **1.0×** |
+| `2026-12-16` | 43,504 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (100)` &middot; `bank (29)` &middot; `portal (24)` &middot; `support (22)` &middot; `hop (17)` &middot; `ledger (15)` &middot; `tron (14)` &middot; `sui (13)` &middot; `official (12)` &middot; `maple (12)` &middot; `bofa (12)` &middot; `service (10)` &middot; `curve (9)` &middot; `xlm (8)` &middot; `auth (8)`
+`login (844)` &middot; `dia (181)` &middot; `portal (44)` &middot; `hop (34)` &middot; `bank (33)` &middot; `bofa (27)` &middot; `official (26)` &middot; `support (26)` &middot; `bonus (24)` &middot; `ledger (23)` &middot; `maple (21)` &middot; `tron (20)` &middot; `sui (18)` &middot; `capital (17)` &middot; `service (16)`
 
 ### 📥 Download Threat Intelligence
 
