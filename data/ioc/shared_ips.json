@@ -1,35 +1,7 @@
 {
-  "generated": "2026-12-16",
-  "count": 6,
+  "generated": "2026-12-17",
+  "count": 2,
   "ips": [
-    {
-      "ip": "207.207.210.107",
-      "count": 9,
-      "country": "US",
-      "domains": [
-        "krode.sbs",
-        "motif.buzz",
-        "pencintaultra.cyou",
-        "saas-fee.cyou",
-        "sapling.bond",
-        "schoolcourier.buzz",
-        "screaming.buzz",
-        "siarnpark.cfd",
-        "ultradihati.cyou"
-      ]
-    },
-    {
-      "ip": "207.207.210.229",
-      "count": 5,
-      "country": "US",
-      "domains": [
-        "ama4ko.cyou",
-        "cliff411.cyou",
-        "cocu.buzz",
-        "mikuu.cyou",
-        "strongsville.bond"
-      ]
-    },
     {
       "ip": "207.207.210.23",
       "count": 5,
@@ -43,35 +15,13 @@
       ]
     },
     {
-      "ip": "188.114.97.3",
-      "count": 4,
-      "country": "",
-      "domains": [
-        "angelporno.buzz",
-        "siarnpark.cyou",
-        "t7iif.cyou",
-        "xxx24.buzz"
-      ]
-    },
-    {
-      "ip": "188.114.96.3",
-      "count": 4,
-      "country": "",
-      "domains": [
-        "i3sbn.cyou",
-        "j8hnn.cyou",
-        "promo-autostrada.cfd",
-        "wpsuplementz.cfd"
-      ]
-    },
-    {
-      "ip": "23.227.38.65",
+      "ip": "207.207.210.229",
       "count": 3,
-      "country": "CA",
+      "country": "US",
       "domains": [
-        "bloom-thread.buzz",
-        "fin-tasticbetta.buzz",
-        "oceanpulse.buzz"
+        "ama4ko.cyou",
+        "cliff411.cyou",
+        "mikuu.cyou"
       ]
     }
   ]

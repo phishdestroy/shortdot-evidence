@@ -39,7 +39,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-16`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-17`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -61,9 +61,9 @@ They were meant to be <i>counted.</i><br/>
 |:--|--:|--:|--:|--:|--:|--:|
 | `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
-| `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 2 | — | $388,519 |
-| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 2 | — | $735,990 |
-| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 2 | — | $467,654 |
+| `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 1 | — | $388,519 |
+| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 1 | — | $735,990 |
+| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 1 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 1 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
 
@@ -72,21 +72,19 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         26 (83.9%)
-CA  ██░░░░░░░░░░░░░░░░          3 (9.7%)
-VN  ░░░░░░░░░░░░░░░░░░          1 (3.2%)
-ES  ░░░░░░░░░░░░░░░░░░          1 (3.2%)
+US  ██████████████████         16 (94.1%)
+CA  █░░░░░░░░░░░░░░░░░          1 (5.9%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-16` | 43,504 | **1.0×** |
+| `2026-12-17` | 29,595 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`login (844)` &middot; `dia (181)` &middot; `portal (44)` &middot; `hop (34)` &middot; `bank (33)` &middot; `bofa (27)` &middot; `official (26)` &middot; `support (26)` &middot; `bonus (24)` &middot; `ledger (23)` &middot; `maple (21)` &middot; `tron (20)` &middot; `sui (18)` &middot; `capital (17)` &middot; `service (16)`
+`login (838)` &middot; `dia (81)` &middot; `portal (20)` &middot; `bonus (19)` &middot; `hop (17)` &middot; `bofa (15)` &middot; `capital (14)` &middot; `official (14)` &middot; `aurora (12)` &middot; `drift (12)` &middot; `eos (9)` &middot; `maple (9)` &middot; `fund (9)` &middot; `invest (8)` &middot; `access (8)`
 
 ### 📥 Download Threat Intelligence
 
