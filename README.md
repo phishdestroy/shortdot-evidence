@@ -84,7 +84,7 @@ CA  █░░░░░░░░░░░░░░░░░          1 (5.9%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`login (838)` &middot; `dia (81)` &middot; `portal (20)` &middot; `bonus (19)` &middot; `hop (17)` &middot; `bofa (15)` &middot; `capital (14)` &middot; `official (14)` &middot; `aurora (12)` &middot; `drift (12)` &middot; `eos (9)` &middot; `maple (9)` &middot; `fund (9)` &middot; `invest (8)` &middot; `access (8)`
+`login (838)` &middot; `dia (81)` &middot; `portal (20)` &middot; `bonus (19)` &middot; `hop (17)` &middot; `bofa (15)` &middot; `capital (14)` &middot; `official (14)` &middot; `aurora (12)` &middot; `drift (12)` &middot; `eos (9)` &middot; `maple (9)` &middot; `fund (9)` &middot; `ledger (8)` &middot; `amex (8)`
 
 ### 📥 Download Threat Intelligence
 
