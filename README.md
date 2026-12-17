@@ -59,7 +59,7 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 2 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 1 | — | $388,519 |
 | `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 1 | — | $735,990 |
@@ -88,7 +88,7 @@ SG  ░░░░░░░░░░░░░░░░░░          1 (3.3%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`login (843)` &middot; `dia (113)` &middot; `bonus (41)` &middot; `portal (34)` &middot; `hop (31)` &middot; `official (26)` &middot; `capital (22)` &middot; `access (20)` &middot; `neo (16)` &middot; `bofa (15)` &middot; `aurora (14)` &middot; `drift (14)` &middot; `maple (13)` &middot; `eos (12)` &middot; `service (11)`
+`login (843)` &middot; `dia (113)` &middot; `bonus (41)` &middot; `portal (34)` &middot; `hop (31)` &middot; `official (26)` &middot; `capital (22)` &middot; `access (20)` &middot; `neo (16)` &middot; `bofa (15)` &middot; `drift (14)` &middot; `aurora (14)` &middot; `maple (13)` &middot; `eos (12)` &middot; `service (11)`
 
 ### 📥 Download Threat Intelligence
 

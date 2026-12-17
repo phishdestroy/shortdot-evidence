@@ -522,15 +522,6 @@
       "v8shipinbofangqi.sbs",
       "zhenrencsshizhangaoqingshipinbofang.cyou"
     ],
-    "aurora": [
-      "auroracalandria.cfd",
-      "auroracrest.cyou",
-      "aurorametric.cyou",
-      "auroramint.cfd",
-      "aurorapath.cyou",
-      "aurorastrand.cyou",
-      "auroravault.cyou"
-    ],
     "drift": [
       "driftanchor.cyou",
       "driftbirch.cfd",
@@ -539,6 +530,15 @@
       "driftquarry.cyou",
       "driftworks.cfd",
       "petalaspenyeastmangoeldernobletroutappledriftmelonirisnestember.cyou"
+    ],
+    "aurora": [
+      "auroracalandria.cfd",
+      "auroracrest.cyou",
+      "aurorametric.cyou",
+      "auroramint.cfd",
+      "aurorapath.cyou",
+      "aurorastrand.cyou",
+      "auroravault.cyou"
     ],
     "maple": [
       "cometmaple.cyou",
@@ -595,6 +595,13 @@
       "teafpdvgcnft.buzz",
       "v1nft.cyou"
     ],
+    "near": [
+      "near-dates-onchain.cfd",
+      "near-family-prop.cfd",
+      "nears-dates-evm.cfd",
+      "nears-govern-props.cfd",
+      "stonearcberry.cyou"
+    ],
     "bank": [
       "bankeela.bond",
       "banking-mobile-westreet.cfd",
@@ -606,13 +613,6 @@
       "scriptbank.bond",
       "solarwindbank.sbs",
       "winterwoodbank.cyou"
-    ],
-    "near": [
-      "near-dates-onchain.cfd",
-      "near-family-prop.cfd",
-      "nears-dates-evm.cfd",
-      "nears-govern-props.cfd",
-      "stonearcberry.cyou"
     ],
     "wise": [
       "dunewise.cyou",
@@ -637,17 +637,6 @@
       "gamextopup.bond",
       "gamextopup.cyou"
     ],
-    "fund": [
-      "ffundo.cfd",
-      "fundcrestmere.cfd",
-      "fundstransfer.icu",
-      "mrdfundo.cfd",
-      "njfundo.cfd",
-      "riifundo.cfd",
-      "ripefundosdein.cfd",
-      "umfifundosdein.cfd",
-      "wpreservacaofundo.cfd"
-    ],
     "iron": [
       "grirontein.bond",
       "indexesenvironmentaldevil82.sbs",
@@ -659,15 +648,26 @@
       "sanjiemeimeirongdian.cfd",
       "zelquaviron.sbs"
     ],
-    "ledger": [
-      "ashwoodledger.cfd",
-      "coralledger.cfd",
-      "dawnledger.cyou",
-      "glenledger.cfd",
-      "lindenledger.cfd",
-      "spruceledger.cfd",
-      "timberledger.cfd",
-      "woodledger.cfd"
+    "fund": [
+      "ffundo.cfd",
+      "fundcrestmere.cfd",
+      "fundstransfer.icu",
+      "mrdfundo.cfd",
+      "njfundo.cfd",
+      "riifundo.cfd",
+      "ripefundosdein.cfd",
+      "umfifundosdein.cfd",
+      "wpreservacaofundo.cfd"
+    ],
+    "mango": [
+      "airfoiladventuremango.sbs",
+      "fabiochimango.cfd",
+      "gliderdaysmango.sbs",
+      "mangongchundishibu.buzz",
+      "pearlamberyachtmangoeaglenectartigeramberdaisymangoindexnectard.cfd",
+      "pearlamberyachtmangoeaglenectartigeramberdaisymangoindexnectard.sbs",
+      "petalaspenyeastmangoeldernobletroutappledriftmelonirisnestember.cyou",
+      "plumeaspenyachtmangoembernesttrailamberdaisymistirisnylonspruce.cyou"
     ],
     "gaming": [
       "bkkgaminglogin.bond",
@@ -679,15 +679,15 @@
       "trpashagaming.icu",
       "uktopgaming.cfd"
     ],
-    "case": [
-      "casefvr.sbs",
-      "casekkswq.sbs",
-      "caseqvx.sbs",
-      "coincase.cfd",
-      "coincase.cyou",
-      "hearingcases.cyou",
-      "raincitycases.cfd",
-      "wcaseb.cyou"
+    "prize": [
+      "luck-prize.sbs",
+      "portal-prize.sbs",
+      "prize-live.sbs",
+      "prize-priz.sbs",
+      "prize-prize.sbs",
+      "prize-sloty.sbs",
+      "prizepanther.bond",
+      "prizepeanther.bond"
     ],
     "flint": [
       "duskflint.bond",
@@ -709,31 +709,31 @@
       "ravelixinvest.cfd",
       "ravelixinvest.sbs"
     ],
+    "case": [
+      "casefvr.sbs",
+      "casekkswq.sbs",
+      "caseqvx.sbs",
+      "coincase.cfd",
+      "coincase.cyou",
+      "hearingcases.cyou",
+      "raincitycases.cfd",
+      "wcaseb.cyou"
+    ],
+    "ledger": [
+      "ashwoodledger.cfd",
+      "coralledger.cfd",
+      "dawnledger.cyou",
+      "glenledger.cfd",
+      "lindenledger.cfd",
+      "spruceledger.cfd",
+      "timberledger.cfd",
+      "woodledger.cfd"
+    ],
     "tron": [
       "geartronic.bond",
       "nezertronix-pro-hr.sbs",
       "strongties.bond",
       "xtronchainlimited.sbs"
-    ],
-    "mango": [
-      "airfoiladventuremango.sbs",
-      "fabiochimango.cfd",
-      "gliderdaysmango.sbs",
-      "mangongchundishibu.buzz",
-      "pearlamberyachtmangoeaglenectartigeramberdaisymangoindexnectard.cfd",
-      "pearlamberyachtmangoeaglenectartigeramberdaisymangoindexnectard.sbs",
-      "petalaspenyeastmangoeldernobletroutappledriftmelonirisnestember.cyou",
-      "plumeaspenyachtmangoembernesttrailamberdaisymistirisnylonspruce.cyou"
-    ],
-    "prize": [
-      "luck-prize.sbs",
-      "portal-prize.sbs",
-      "prize-live.sbs",
-      "prize-priz.sbs",
-      "prize-prize.sbs",
-      "prize-sloty.sbs",
-      "prizepanther.bond",
-      "prizepeanther.bond"
     ]
   }
 }
