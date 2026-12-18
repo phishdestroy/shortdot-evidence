@@ -1,15 +1,50 @@
 {
   "generated": "2026-12-18",
-  "count": 1,
+  "count": 3,
   "ips": [
     {
+      "ip": "43.134.226.173",
+      "count": 15,
+      "country": "SG",
+      "domains": [
+        "asdfghmn.cfd",
+        "bueh6f9p.cfd",
+        "e4f7g3h9.cfd",
+        "f2g6h9j4.cfd",
+        "f9g5h7j3.cfd",
+        "h7j3k8m4.cfd",
+        "k8m4n9o3.cfd",
+        "mnbvcxzb.cfd",
+        "mnbvcxzc.cfd",
+        "poutyrwe.cfd",
+        "q11i7yhm.cfd",
+        "v3w9x4y7.cfd",
+        "wjswnjf3.cfd",
+        "ycgsxndtw.cfd",
+        "zovarepne.cfd"
+      ]
+    },
+    {
       "ip": "207.207.210.107",
-      "count": 3,
+      "count": 5,
       "country": "US",
       "domains": [
+        "3dgsinc.sbs",
         "chipvault.buzz",
         "cyberforge.buzz",
-        "gemini.qpon"
+        "gemini.qpon",
+        "ycbcy.sbs"
+      ]
+    },
+    {
+      "ip": "207.207.210.229",
+      "count": 4,
+      "country": "US",
+      "domains": [
+        "emails4u.cfd",
+        "fuckvip.cfd",
+        "sbsbs.sbs",
+        "williamcheung.buzz"
       ]
     }
   ]

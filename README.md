@@ -72,23 +72,25 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████          7 (53.8%)
-JP  █████░░░░░░░░░░░░░          2 (15.4%)
-CA  ██░░░░░░░░░░░░░░░░          1 (7.7%)
-DE  ██░░░░░░░░░░░░░░░░          1 (7.7%)
-BG  ██░░░░░░░░░░░░░░░░          1 (7.7%)
-SG  ██░░░░░░░░░░░░░░░░          1 (7.7%)
+US  ██████████████████         19 (42.2%)
+SG  ███████████████░░░         16 (35.6%)
+DE  ██░░░░░░░░░░░░░░░░          3 (6.7%)
+JP  █░░░░░░░░░░░░░░░░░          2 (4.4%)
+HK  █░░░░░░░░░░░░░░░░░          2 (4.4%)
+LU  ░░░░░░░░░░░░░░░░░░          1 (2.2%)
+CA  ░░░░░░░░░░░░░░░░░░          1 (2.2%)
+BG  ░░░░░░░░░░░░░░░░░░          1 (2.2%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-18` | 8,329 | **1.0×** |
+| `2026-12-18` | 20,082 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (32)` &middot; `bonus (22)` &middot; `portal (14)` &middot; `hop (14)` &middot; `official (12)` &middot; `access (12)` &middot; `neo (10)` &middot; `capital (8)` &middot; `instagram (6)` &middot; `mango (6)` &middot; `verify (6)` &middot; `wise (6)` &middot; `bank (6)` &middot; `gift (5)` &middot; `bitcoin (5)`
+`dia (46)` &middot; `hop (38)` &middot; `bonus (37)` &middot; `portal (28)` &middot; `access (27)` &middot; `capital (20)` &middot; `official (18)` &middot; `crypto (16)` &middot; `neo (15)` &middot; `service (14)` &middot; `finance (13)` &middot; `wise (12)` &middot; `bitcoin (11)` &middot; `bank (11)` &middot; `login (11)`
 
 ### 📥 Download Threat Intelligence
 
