@@ -1,41 +1,15 @@
 {
-  "generated": "2026-12-17",
-  "count": 3,
+  "generated": "2026-12-18",
+  "count": 1,
   "ips": [
     {
-      "ip": "207.207.210.229",
-      "count": 5,
-      "country": "US",
-      "domains": [
-        "ama4ko.cyou",
-        "cliff411.cyou",
-        "fuckvip.cfd",
-        "mikuu.cyou",
-        "sbsbs.sbs"
-      ]
-    },
-    {
-      "ip": "207.207.210.23",
-      "count": 5,
-      "country": "US",
-      "domains": [
-        "btaop.sbs",
-        "ktoun.sbs",
-        "ohsmg.sbs",
-        "ppsez.sbs",
-        "vbpuo.sbs"
-      ]
-    },
-    {
       "ip": "207.207.210.107",
-      "count": 5,
+      "count": 3,
       "country": "US",
       "domains": [
         "chipvault.buzz",
         "cyberforge.buzz",
-        "gemini.qpon",
-        "krode.sbs",
-        "sapling.bond"
+        "gemini.qpon"
       ]
     }
   ]
