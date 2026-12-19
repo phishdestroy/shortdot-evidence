@@ -72,22 +72,22 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-SG  ██████████████████         15 (46.9%)
-US  ██████████████░░░░         12 (37.5%)
-DE  ██░░░░░░░░░░░░░░░░          2 (6.2%)
-HK  ██░░░░░░░░░░░░░░░░          2 (6.2%)
-LU  █░░░░░░░░░░░░░░░░░          1 (3.1%)
+US  ██████████████████         18 (47.4%)
+SG  ███████████████░░░         15 (39.5%)
+DE  ██░░░░░░░░░░░░░░░░          2 (5.3%)
+HK  ██░░░░░░░░░░░░░░░░          2 (5.3%)
+LU  █░░░░░░░░░░░░░░░░░          1 (2.6%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-19` | 11,753 | **1.0×** |
+| `2026-12-19` | 99,730 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`hop (24)` &middot; `bonus (15)` &middot; `access (15)` &middot; `dia (14)` &middot; `portal (14)` &middot; `crypto (13)` &middot; `capital (12)` &middot; `tiktok (11)` &middot; `fund (10)` &middot; `service (9)` &middot; `finance (8)` &middot; `prize (7)` &middot; `official (6)` &middot; `wise (6)` &middot; `login (6)`
+`dia (75)` &middot; `hop (49)` &middot; `gmx (40)` &middot; `crypto (29)` &middot; `bonus (28)` &middot; `portal (26)` &middot; `official (25)` &middot; `neo (25)` &middot; `eos (23)` &middot; `access (23)` &middot; `rug (19)` &middot; `bnb (18)` &middot; `sui (17)` &middot; `okx (16)` &middot; `drift (16)`
 
 ### 📥 Download Threat Intelligence
 

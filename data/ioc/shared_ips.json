@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-19",
-  "count": 1,
+  "count": 4,
   "ips": [
     {
       "ip": "43.134.226.173",
@@ -22,6 +22,37 @@
         "wjswnjf3.cfd",
         "ycgsxndtw.cfd",
         "zovarepne.cfd"
+      ]
+    },
+    {
+      "ip": "207.207.210.229",
+      "count": 4,
+      "country": "US",
+      "domains": [
+        "emails4u.cfd",
+        "lordfilmtail.sbs",
+        "the10speedentrepreneur.buzz",
+        "williamcheung.buzz"
+      ]
+    },
+    {
+      "ip": "207.207.210.50",
+      "count": 3,
+      "country": "US",
+      "domains": [
+        "123-movies.buzz",
+        "cocu2.buzz",
+        "erogene7.buzz"
+      ]
+    },
+    {
+      "ip": "207.207.210.107",
+      "count": 3,
+      "country": "US",
+      "domains": [
+        "3dgsinc.sbs",
+        "marketingboost.buzz",
+        "ycbcy.sbs"
       ]
     }
   ]
