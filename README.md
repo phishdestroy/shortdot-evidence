@@ -87,7 +87,7 @@ LU  █░░░░░░░░░░░░░░░░░          1 (2.6%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (75)` &middot; `hop (49)` &middot; `gmx (40)` &middot; `crypto (29)` &middot; `bonus (28)` &middot; `portal (26)` &middot; `official (25)` &middot; `neo (25)` &middot; `access (23)` &middot; `eos (23)` &middot; `rug (19)` &middot; `bnb (18)` &middot; `sui (17)` &middot; `okx (16)` &middot; `drift (16)`
+`dia (75)` &middot; `hop (49)` &middot; `gmx (40)` &middot; `crypto (29)` &middot; `bonus (28)` &middot; `portal (26)` &middot; `neo (25)` &middot; `official (25)` &middot; `eos (23)` &middot; `access (23)` &middot; `rug (19)` &middot; `bnb (18)` &middot; `sui (17)` &middot; `okx (16)` &middot; `capital (16)`
 
 ### 📥 Download Threat Intelligence
 

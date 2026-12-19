@@ -227,33 +227,6 @@
       "sait-portal.sbs",
       "talent-searchportal.cfd"
     ],
-    "official": [
-      "admiralx-official.cfd",
-      "antofficial.cfd",
-      "bonus-official.sbs",
-      "dengi-official.sbs",
-      "dostup-official.sbs",
-      "greenhubofficial.bond",
-      "igry-official-avtomaty.sbs",
-      "jackpot-obzor-official.sbs",
-      "lbas-official.icu",
-      "njuskalofficial.cfd",
-      "official-gold-start.sbs",
-      "official-official-vhod.sbs",
-      "officialquasi-us.sbs",
-      "officialquasi.sbs",
-      "officialslots-brn.sbs",
-      "officialslots-s8m.sbs",
-      "oficial-official.sbs",
-      "pincco-official.sbs",
-      "pincko-official.sbs",
-      "plnco-official.sbs",
-      "riobet-official.sbs",
-      "star-official-oficial.sbs",
-      "vodkaofficial.sbs",
-      "win-official.sbs",
-      "zal-luck-official.sbs"
-    ],
     "neo": [
       "2gneo8wb.cyou",
       "6erneoi8y.cyou",
@@ -281,30 +254,32 @@
       "wypneou.cyou",
       "yk20bneour.cfd"
     ],
-    "access": [
-      "access-rating.sbs",
-      "access0-p1ge-6739.sbs",
-      "accessgwp168.cfd",
-      "accessgwp168.sbs",
-      "adobe-sharedfile-accesscenter.sbs",
-      "aktualnoe-guide-access.sbs",
-      "mobile-winner-access.sbs",
-      "mostbet-access13.cfd",
-      "mostbet-access144.cyou",
-      "mostbet-access156.cfd",
-      "mostbet-access175.cyou",
-      "mostbet-access263.cfd",
-      "mostbet-access326.cfd",
-      "mostbet-access375.cyou",
-      "mostbet-access425.cfd",
-      "mostbet-access640.cyou",
-      "mostbet-access645.cyou",
-      "mostbet-access710.cfd",
-      "mostbet-access714.cyou",
-      "mostbet-access95.cfd",
-      "mostbet-access998.icu",
-      "novoe-access.sbs",
-      "portal-access.sbs"
+    "official": [
+      "admiralx-official.cfd",
+      "antofficial.cfd",
+      "bonus-official.sbs",
+      "dengi-official.sbs",
+      "dostup-official.sbs",
+      "greenhubofficial.bond",
+      "igry-official-avtomaty.sbs",
+      "jackpot-obzor-official.sbs",
+      "lbas-official.icu",
+      "njuskalofficial.cfd",
+      "official-gold-start.sbs",
+      "official-official-vhod.sbs",
+      "officialquasi-us.sbs",
+      "officialquasi.sbs",
+      "officialslots-brn.sbs",
+      "officialslots-s8m.sbs",
+      "oficial-official.sbs",
+      "pincco-official.sbs",
+      "pincko-official.sbs",
+      "plnco-official.sbs",
+      "riobet-official.sbs",
+      "star-official-oficial.sbs",
+      "vodkaofficial.sbs",
+      "win-official.sbs",
+      "zal-luck-official.sbs"
     ],
     "eos": [
       "7geos9i.cyou",
@@ -330,6 +305,31 @@
       "xvideoss.buzz",
       "yeossub.cyou",
       "zeosypv.cyou"
+    ],
+    "access": [
+      "access-rating.sbs",
+      "access0-p1ge-6739.sbs",
+      "accessgwp168.cfd",
+      "accessgwp168.sbs",
+      "adobe-sharedfile-accesscenter.sbs",
+      "aktualnoe-guide-access.sbs",
+      "mobile-winner-access.sbs",
+      "mostbet-access13.cfd",
+      "mostbet-access144.cyou",
+      "mostbet-access156.cfd",
+      "mostbet-access175.cyou",
+      "mostbet-access263.cfd",
+      "mostbet-access326.cfd",
+      "mostbet-access375.cyou",
+      "mostbet-access425.cfd",
+      "mostbet-access640.cyou",
+      "mostbet-access645.cyou",
+      "mostbet-access710.cfd",
+      "mostbet-access714.cyou",
+      "mostbet-access95.cfd",
+      "mostbet-access998.icu",
+      "novoe-access.sbs",
+      "portal-access.sbs"
     ],
     "rug": [
       "1lq7rugm.cyou",
@@ -409,16 +409,6 @@
       "v7iv3-1dnfi-okxtmj.cyou",
       "vximokx.cyou"
     ],
-    "drift": [
-      "driftatlas.sbs",
-      "driftheath.cyou",
-      "driftkindlamp.cfd",
-      "driftledger.cyou",
-      "driftmaple.cfd",
-      "driftsolar21.cfd",
-      "driftycloud.icu",
-      "nexdrift.bond"
-    ],
     "capital": [
       "3gcapital.cfd",
       "3gcapital.sbs",
@@ -437,6 +427,16 @@
       "sterlingdigitalcapital.cfd",
       "technologycapital.cfd"
     ],
+    "drift": [
+      "driftatlas.sbs",
+      "driftheath.cyou",
+      "driftkindlamp.cfd",
+      "driftledger.cyou",
+      "driftmaple.cfd",
+      "driftsolar21.cfd",
+      "driftycloud.icu",
+      "nexdrift.bond"
+    ],
     "xrp": [
       "afxrxrp.cyou",
       "eocxrp9b.cyou",
@@ -453,21 +453,6 @@
       "xrpc07if.cyou",
       "xrpvksz.cfd"
     ],
-    "tiktok": [
-      "skachat-tiktok.buzz",
-      "skachat-tiktok.sbs",
-      "tiktok-android.buzz",
-      "tiktok-android.sbs",
-      "tiktok-app-ru.buzz",
-      "tiktok-app-ru.sbs",
-      "tiktok-mod-apk-ru.buzz",
-      "tiktok-mod-apk-ru.sbs",
-      "tiktok-mod-p1.buzz",
-      "tiktok-mod-p1.sbs",
-      "tiktokerc.buzz",
-      "tiktokpremium.cfd",
-      "tiktokpremium.cyou"
-    ],
     "login": [
       "aplinlogin.cfd",
       "auth-tdsecurelogin.cfd",
@@ -483,19 +468,20 @@
       "play-login.sbs",
       "top-loginspin.sbs"
     ],
-    "fund": [
-      "amfundo.cfd",
-      "fundacja-life.sbs",
-      "fundarragpt.cfd",
-      "fundarragpt.sbs",
-      "fundcux.cyou",
-      "fundsreceive.cfd",
-      "iifundo.cfd",
-      "junctionfundmere.cfd",
-      "rocksfundo.cfd",
-      "rvfundo.cfd",
-      "rvvfundo.cfd",
-      "solfundo.cfd"
+    "tiktok": [
+      "skachat-tiktok.buzz",
+      "skachat-tiktok.sbs",
+      "tiktok-android.buzz",
+      "tiktok-android.sbs",
+      "tiktok-app-ru.buzz",
+      "tiktok-app-ru.sbs",
+      "tiktok-mod-apk-ru.buzz",
+      "tiktok-mod-apk-ru.sbs",
+      "tiktok-mod-p1.buzz",
+      "tiktok-mod-p1.sbs",
+      "tiktokerc.buzz",
+      "tiktokpremium.cfd",
+      "tiktokpremium.cyou"
     ],
     "nft": [
       "0nften5sq.cyou",
@@ -525,31 +511,19 @@
       "rylemoorfinance.cfd",
       "rylemoorfinance.sbs"
     ],
-    "service": [
-      "atakhosroservice.icu",
-      "connectservices.bond",
-      "fraktservicel771499.cfd",
-      "jlhandymanservicesltd.cfd",
-      "services-public.sbs",
-      "servicesau.sbs",
-      "servicesconnect.bond",
-      "servicesdirect.bond",
-      "summitservice.icu",
-      "thewhitefalcononlineservices.sbs",
-      "varietystoremultiservices.sbs"
-    ],
-    "xlm": [
-      "08zdxlm5.cyou",
-      "ahpxlm.cyou",
-      "hxlmqtmbt.cyou",
-      "jklopxlm6-bcd235.cyou",
-      "m7xlme3.cyou",
-      "oajxlmg.cfd",
-      "rhqxlmj6.cyou",
-      "vxlmubg.cyou",
-      "xlmfmoq.cyou",
-      "xlmsxia.cyou",
-      "xlmykre.cyou"
+    "fund": [
+      "amfundo.cfd",
+      "fundacja-life.sbs",
+      "fundarragpt.cfd",
+      "fundarragpt.sbs",
+      "fundcux.cyou",
+      "fundsreceive.cfd",
+      "iifundo.cfd",
+      "junctionfundmere.cfd",
+      "rocksfundo.cfd",
+      "rvfundo.cfd",
+      "rvvfundo.cfd",
+      "solfundo.cfd"
     ],
     "prize": [
       "aktualnoe-prize.sbs",
@@ -564,6 +538,44 @@
       "super-prize.sbs",
       "zerkalo-prize-live.sbs"
     ],
+    "xlm": [
+      "08zdxlm5.cyou",
+      "ahpxlm.cyou",
+      "hxlmqtmbt.cyou",
+      "jklopxlm6-bcd235.cyou",
+      "m7xlme3.cyou",
+      "oajxlmg.cfd",
+      "rhqxlmj6.cyou",
+      "vxlmubg.cyou",
+      "xlmfmoq.cyou",
+      "xlmsxia.cyou",
+      "xlmykre.cyou"
+    ],
+    "service": [
+      "atakhosroservice.icu",
+      "connectservices.bond",
+      "fraktservicel771499.cfd",
+      "jlhandymanservicesltd.cfd",
+      "services-public.sbs",
+      "servicesau.sbs",
+      "servicesconnect.bond",
+      "servicesdirect.bond",
+      "summitservice.icu",
+      "thewhitefalcononlineservices.sbs",
+      "varietystoremultiservices.sbs"
+    ],
+    "zoom": [
+      "konkurszoom.sbs",
+      "teamzoommeetingcenter-id.sbs",
+      "visibilityzoomprivatedoc.cfd",
+      "zooma-971.buzz",
+      "zooma-9719.sbs",
+      "zooma346.sbs",
+      "zooma512.sbs",
+      "zooma629.buzz",
+      "zooma685.sbs",
+      "zoomaoficialuz976.cfd"
+    ],
     "bitcoin": [
       "betanoonlinebitcoincasino.icu",
       "bilrexbitcoin72.cfd",
@@ -575,18 +587,6 @@
       "jetbet-bitcoincasinocashout.icu",
       "okingbet-bestbitcoincasino.icu",
       "softbet-bitcoincasinobonuses.icu"
-    ],
-    "earn": [
-      "ailearnbox.sbs",
-      "ailearnkit.sbs",
-      "ailearnway.sbs",
-      "earn-nexa.cyou",
-      "learnally.cyou",
-      "learnhaven.cyou",
-      "learnjoy.buzz",
-      "learnwise.cyou",
-      "learnwitheurekii.sbs",
-      "pklearningcommunity.sbs"
     ],
     "wise": [
       "aidatawise.sbs",
@@ -612,12 +612,17 @@
       "maplestar.cyou",
       "valleymaple.cyou"
     ],
-    "support": [
-      "device-support.icu",
-      "support-devicemaps.cfd",
-      "support-plus.bond",
-      "supportplus.bond",
-      "windy-support.cyou"
+    "earn": [
+      "ailearnbox.sbs",
+      "ailearnkit.sbs",
+      "ailearnway.sbs",
+      "earn-nexa.cyou",
+      "learnally.cyou",
+      "learnhaven.cyou",
+      "learnjoy.buzz",
+      "learnwise.cyou",
+      "learnwitheurekii.sbs",
+      "pklearningcommunity.sbs"
     ]
   }
 }
