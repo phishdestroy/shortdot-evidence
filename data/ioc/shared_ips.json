@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18",
-  "count": 3,
+  "generated": "2026-12-19",
+  "count": 1,
   "ips": [
     {
       "ip": "43.134.226.173",
@@ -22,29 +22,6 @@
         "wjswnjf3.cfd",
         "ycgsxndtw.cfd",
         "zovarepne.cfd"
-      ]
-    },
-    {
-      "ip": "207.207.210.107",
-      "count": 5,
-      "country": "US",
-      "domains": [
-        "3dgsinc.sbs",
-        "chipvault.buzz",
-        "cyberforge.buzz",
-        "gemini.qpon",
-        "ycbcy.sbs"
-      ]
-    },
-    {
-      "ip": "207.207.210.229",
-      "count": 4,
-      "country": "US",
-      "domains": [
-        "emails4u.cfd",
-        "fuckvip.cfd",
-        "sbsbs.sbs",
-        "williamcheung.buzz"
       ]
     }
   ]
