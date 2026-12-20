@@ -84,7 +84,7 @@ CA  ░░░░░░░░░░░░░░░░░░          1 (4.5%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (85)` &middot; `gmx (62)` &middot; `hop (40)` &middot; `bonus (37)` &middot; `neo (37)` &middot; `portal (32)` &middot; `sui (31)` &middot; `crypto (28)` &middot; `official (28)` &middot; `eos (26)` &middot; `xrp (22)` &middot; `okx (21)` &middot; `xlm (20)` &middot; `bnb (19)` &middot; `nft (18)`
+`dia (85)` &middot; `gmx (62)` &middot; `hop (40)` &middot; `bonus (37)` &middot; `neo (37)` &middot; `portal (32)` &middot; `sui (31)` &middot; `official (28)` &middot; `crypto (28)` &middot; `eos (26)` &middot; `xrp (22)` &middot; `okx (21)` &middot; `xlm (20)` &middot; `bnb (19)` &middot; `nft (18)`
 
 ### 📥 Download Threat Intelligence
 
