@@ -39,7 +39,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-19`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-20`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -59,7 +59,7 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
 | `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
@@ -72,22 +72,18 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         18 (47.4%)
-SG  ███████████████░░░         15 (39.5%)
-DE  ██░░░░░░░░░░░░░░░░          2 (5.3%)
-HK  ██░░░░░░░░░░░░░░░░          2 (5.3%)
-LU  █░░░░░░░░░░░░░░░░░          1 (2.6%)
+US  ██████████████████          6 (100.0%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-19` | 99,730 | **1.0×** |
+| `2026-12-20` | 87,977 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (75)` &middot; `hop (49)` &middot; `gmx (40)` &middot; `crypto (29)` &middot; `bonus (28)` &middot; `portal (26)` &middot; `neo (25)` &middot; `official (25)` &middot; `eos (23)` &middot; `access (23)` &middot; `rug (19)` &middot; `bnb (18)` &middot; `sui (17)` &middot; `okx (16)` &middot; `capital (16)`
+`dia (61)` &middot; `gmx (38)` &middot; `hop (25)` &middot; `neo (20)` &middot; `official (19)` &middot; `eos (17)` &middot; `crypto (16)` &middot; `sui (16)` &middot; `rug (15)` &middot; `bnb (14)` &middot; `xrp (13)` &middot; `bonus (13)` &middot; `drift (12)` &middot; `portal (12)` &middot; `okx (10)`
 
 ### 📥 Download Threat Intelligence
 
