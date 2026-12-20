@@ -72,18 +72,19 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████          6 (100.0%)
+US  ██████████████████         21 (95.5%)
+CA  ░░░░░░░░░░░░░░░░░░          1 (4.5%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-20` | 87,977 | **1.0×** |
+| `2026-12-20` | 165,511 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (61)` &middot; `gmx (38)` &middot; `hop (25)` &middot; `neo (20)` &middot; `official (19)` &middot; `eos (17)` &middot; `crypto (16)` &middot; `sui (16)` &middot; `rug (15)` &middot; `bnb (14)` &middot; `xrp (13)` &middot; `bonus (13)` &middot; `drift (12)` &middot; `portal (12)` &middot; `okx (10)`
+`dia (85)` &middot; `gmx (62)` &middot; `hop (40)` &middot; `bonus (37)` &middot; `neo (37)` &middot; `portal (32)` &middot; `sui (31)` &middot; `crypto (28)` &middot; `official (28)` &middot; `eos (26)` &middot; `xrp (22)` &middot; `okx (21)` &middot; `xlm (20)` &middot; `bnb (19)` &middot; `nft (18)`
 
 ### 📥 Download Threat Intelligence
 
