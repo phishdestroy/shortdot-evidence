@@ -1,16 +1,15 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "count": 4,
   "ips": [
     {
       "ip": "207.207.210.107",
-      "count": 8,
+      "count": 7,
       "country": "US",
       "domains": [
         "chess.qpon",
         "lordfilm96.icu",
         "lordfilmfrail.cfd",
-        "marketingboost.buzz",
         "mixr.buzz",
         "okbes.icu",
         "servebusinesses.buzz",
@@ -19,24 +18,21 @@
     },
     {
       "ip": "207.207.210.229",
-      "count": 7,
+      "count": 5,
       "country": "US",
       "domains": [
         "6103.buzz",
         "attorcombo.buzz",
         "fambam.buzz",
         "juanitatc.cfd",
-        "lordfilmtail.sbs",
-        "the10speedentrepreneur.buzz",
         "weird.bond"
       ]
     },
     {
       "ip": "188.114.97.3",
-      "count": 5,
+      "count": 4,
       "country": "",
       "domains": [
-        "cannot.cyou",
         "farm3.cfd",
         "farm6.cfd",
         "farmmanual3.cfd",
@@ -45,13 +41,12 @@
     },
     {
       "ip": "188.114.96.3",
-      "count": 4,
+      "count": 3,
       "country": "",
       "domains": [
         "farm2.cfd",
         "farm5.cfd",
-        "kleinanzeigen.bond",
-        "sexvidxxx.buzz"
+        "kleinanzeigen.bond"
       ]
     }
   ]

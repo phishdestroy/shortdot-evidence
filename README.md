@@ -39,7 +39,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-20`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-21`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -59,7 +59,7 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
 | `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
@@ -72,19 +72,19 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         21 (95.5%)
-CA  ░░░░░░░░░░░░░░░░░░          1 (4.5%)
+US  ██████████████████         15 (93.8%)
+CA  █░░░░░░░░░░░░░░░░░          1 (6.2%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-20` | 165,511 | **1.0×** |
+| `2026-12-21` | 77,534 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (85)` &middot; `gmx (62)` &middot; `hop (40)` &middot; `bonus (37)` &middot; `neo (37)` &middot; `portal (32)` &middot; `sui (31)` &middot; `official (28)` &middot; `crypto (28)` &middot; `eos (26)` &middot; `xrp (22)` &middot; `okx (21)` &middot; `xlm (20)` &middot; `bnb (19)` &middot; `nft (18)`
+`gmx (24)` &middot; `dia (24)` &middot; `bonus (24)` &middot; `portal (20)` &middot; `neo (17)` &middot; `sui (15)` &middot; `hop (15)` &middot; `crypto (12)` &middot; `okx (11)` &middot; `xlm (10)` &middot; `eos (9)` &middot; `xrp (9)` &middot; `official (9)` &middot; `secure (9)` &middot; `nft (8)`
 
 ### 📥 Download Threat Intelligence
 
