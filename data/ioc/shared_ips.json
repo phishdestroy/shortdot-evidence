@@ -1,49 +1,87 @@
 {
   "generated": "2026-12-21",
-  "count": 4,
+  "count": 5,
   "ips": [
     {
+      "ip": "3.111.33.1",
+      "count": 23,
+      "country": "IN",
+      "domains": [
+        "ajvlms.sbs",
+        "baacalms.sbs",
+        "bmalms.sbs",
+        "budsamslms.sbs",
+        "budscollegelms.sbs",
+        "budslms.sbs",
+        "bvalms.sbs",
+        "davlms.sbs",
+        "essslms.sbs",
+        "jvlms.sbs",
+        "kalms.sbs",
+        "mmslms.sbs",
+        "npslms.sbs",
+        "oeslms.sbs",
+        "prajnnaacademylms.sbs",
+        "psslms.sbs",
+        "rasss.sbs",
+        "salms.sbs",
+        "ssnlms.sbs",
+        "upslms.sbs",
+        "vjablms.sbs",
+        "vpslms.sbs",
+        "vvnlms.sbs"
+      ]
+    },
+    {
       "ip": "207.207.210.107",
-      "count": 7,
+      "count": 9,
       "country": "US",
       "domains": [
         "chess.qpon",
+        "doubleii.bond",
         "lordfilm96.icu",
         "lordfilmfrail.cfd",
         "mixr.buzz",
+        "null-edge.cfd",
         "okbes.icu",
         "servebusinesses.buzz",
         "themezzanine.sbs"
       ]
     },
     {
+      "ip": "188.114.97.3",
+      "count": 8,
+      "country": "",
+      "domains": [
+        "cliquegentle.cfd",
+        "farm3.cfd",
+        "farm6.cfd",
+        "farmmanual3.cfd",
+        "greenifyhub.cfd",
+        "metriclance.cfd",
+        "nextifylab.cfd",
+        "walkfor.cfd"
+      ]
+    },
+    {
       "ip": "207.207.210.229",
-      "count": 5,
+      "count": 6,
       "country": "US",
       "domains": [
         "6103.buzz",
         "attorcombo.buzz",
         "fambam.buzz",
         "juanitatc.cfd",
+        "novastreamer.cfd",
         "weird.bond"
       ]
     },
     {
-      "ip": "188.114.97.3",
+      "ip": "188.114.96.3",
       "count": 4,
       "country": "",
       "domains": [
-        "farm3.cfd",
-        "farm6.cfd",
-        "farmmanual3.cfd",
-        "walkfor.cfd"
-      ]
-    },
-    {
-      "ip": "188.114.96.3",
-      "count": 3,
-      "country": "",
-      "domains": [
+        "cyberquark.cfd",
         "farm2.cfd",
         "farm5.cfd",
         "kleinanzeigen.bond"

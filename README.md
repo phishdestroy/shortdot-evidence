@@ -59,32 +59,33 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
 | `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
-| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 0 | — | $467,654 |
+| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 1 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
-| `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
+| `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 1 | — | $180,998 |
 
 *Table auto-generated on each daily fetch run.*
 
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         15 (93.8%)
-CA  █░░░░░░░░░░░░░░░░░          1 (6.2%)
+IN  ██████████████████         23 (54.8%)
+US  ██████████████░░░░         18 (42.9%)
+CA  ░░░░░░░░░░░░░░░░░░          1 (2.4%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-21` | 77,534 | **1.0×** |
+| `2026-12-21` | 94,771 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`gmx (24)` &middot; `dia (24)` &middot; `bonus (24)` &middot; `portal (20)` &middot; `neo (17)` &middot; `sui (15)` &middot; `hop (15)` &middot; `crypto (12)` &middot; `okx (11)` &middot; `xlm (10)` &middot; `eos (9)` &middot; `xrp (9)` &middot; `official (9)` &middot; `secure (9)` &middot; `nft (8)`
+`portal (60)` &middot; `bonus (54)` &middot; `dia (39)` &middot; `hop (32)` &middot; `bank (28)` &middot; `gmx (26)` &middot; `official (22)` &middot; `tron (22)` &middot; `sui (20)` &middot; `neo (20)` &middot; `prize (15)` &middot; `xlm (14)` &middot; `eos (14)` &middot; `crypto (13)` &middot; `okx (12)`
 
 ### 📥 Download Threat Intelligence
 
