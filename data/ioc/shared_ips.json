@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "count": 2,
+  "count": 5,
   "ips": [
     {
       "ip": "3.111.33.1",
@@ -30,6 +30,41 @@
         "vjablms.sbs",
         "vpslms.sbs",
         "vvnlms.sbs"
+      ]
+    },
+    {
+      "ip": "207.207.210.229",
+      "count": 5,
+      "country": "US",
+      "domains": [
+        "cliff419.cyou",
+        "drumline.cfd",
+        "kingbilionzonlinemarketing.sbs",
+        "lordfilmgloss.cfd",
+        "novastreamer.cfd"
+      ]
+    },
+    {
+      "ip": "207.207.210.107",
+      "count": 5,
+      "country": "US",
+      "domains": [
+        "depbox.cfd",
+        "doubleii.bond",
+        "lordfilmnook.sbs",
+        "maxmare.cfd",
+        "null-edge.cfd"
+      ]
+    },
+    {
+      "ip": "57.129.75.134",
+      "count": 4,
+      "country": "DE",
+      "domains": [
+        "anjayy.icu",
+        "asoyy.cfd",
+        "gaycorr.cfd",
+        "jwancok.cfd"
       ]
     },
     {
