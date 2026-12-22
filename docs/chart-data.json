@@ -899,6 +899,13 @@
       "revenue_wholesale": 251690.15,
       "icann_fees": 23692.75,
       "path": "data/new/2026/12/2026-12-21.txt"
+    },
+    {
+      "date": "2026-12-22",
+      "count": 17237,
+      "revenue_wholesale": 26253.35,
+      "icann_fees": 4309.25,
+      "path": "data/new/2026/12/2026-12-22.txt"
     }
   ],
   "total_domains": 4634540,
@@ -1010,7 +1017,7 @@
   "pct_gt_1yr": 0,
   "pct_gt_2yr": 0,
   "catch_age_buckets": {
-    "same_day": 94771,
+    "same_day": 17237,
     "within_week": 0,
     "within_month": 0,
     "older": 0
@@ -1019,42 +1026,42 @@
   "fresh_pct": 100.0,
   "burst_days": [
     {
-      "date": "2026-12-21",
-      "count": 94771,
+      "date": "2026-12-22",
+      "count": 17237,
       "x_avg": 1.0
     }
   ],
   "brand_heatmap": {
-    "portal": 60,
-    "bonus": 54,
-    "dia": 39,
-    "hop": 32,
-    "bank": 28,
-    "gmx": 26,
-    "official": 22,
-    "tron": 22,
-    "sui": 20,
-    "neo": 20,
-    "prize": 15,
-    "xlm": 14,
-    "eos": 14,
-    "crypto": 13,
-    "okx": 12,
-    "secure": 11,
-    "claim": 10,
-    "fund": 10,
-    "xrp": 10,
-    "finance": 9,
-    "bnb": 8,
-    "nft": 8,
+    "portal": 40,
+    "bonus": 30,
+    "bank": 26,
+    "hop": 17,
+    "tron": 16,
+    "dia": 15,
+    "official": 13,
+    "prize": 9,
     "drift": 8,
-    "login": 8,
     "alert": 8,
-    "cs2": 8,
-    "claims": 7,
-    "verify": 7,
-    "service": 7,
-    "maple": 7
+    "finance": 6,
+    "fund": 6,
+    "near": 6,
+    "sui": 5,
+    "eos": 5,
+    "login": 5,
+    "ledger": 4,
+    "xlm": 4,
+    "gaming": 4,
+    "claim": 4,
+    "maple": 4,
+    "service": 3,
+    "access": 3,
+    "capital": 3,
+    "verify": 3,
+    "aura": 3,
+    "wise": 3,
+    "bnb": 3,
+    "neo": 3,
+    "apple": 3
   },
   "unranked_pct": 100.0,
   "ranked_count": 2,
@@ -1063,5 +1070,5 @@
   "legit_count": 0,
   "serial_email_count": 0,
   "legit_ratio_pct": 0.0,
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-22"
 }

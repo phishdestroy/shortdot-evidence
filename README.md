@@ -39,7 +39,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-21`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-22`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -72,20 +72,19 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-IN  ██████████████████         23 (54.8%)
-US  ██████████████░░░░         18 (42.9%)
-CA  ░░░░░░░░░░░░░░░░░░          1 (2.4%)
+IN  ██████████████████         23 (88.5%)
+US  ██░░░░░░░░░░░░░░░░          3 (11.5%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-21` | 94,771 | **1.0×** |
+| `2026-12-22` | 17,237 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`portal (60)` &middot; `bonus (54)` &middot; `dia (39)` &middot; `hop (32)` &middot; `bank (28)` &middot; `gmx (26)` &middot; `official (22)` &middot; `tron (22)` &middot; `sui (20)` &middot; `neo (20)` &middot; `prize (15)` &middot; `xlm (14)` &middot; `eos (14)` &middot; `crypto (13)` &middot; `okx (12)`
+`portal (40)` &middot; `bonus (30)` &middot; `bank (26)` &middot; `hop (17)` &middot; `tron (16)` &middot; `dia (15)` &middot; `official (13)` &middot; `prize (9)` &middot; `drift (8)` &middot; `alert (8)` &middot; `finance (6)` &middot; `fund (6)` &middot; `near (6)` &middot; `sui (5)` &middot; `eos (5)`
 
 ### 📥 Download Threat Intelligence
 
