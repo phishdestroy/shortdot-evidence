@@ -1,7 +1,140 @@
 {
   "generated": "2026-12-23",
-  "count": 3,
+  "count": 8,
   "ips": [
+    {
+      "ip": "207.207.210.50",
+      "count": 24,
+      "country": "US",
+      "domains": [
+        "abxrd.bond",
+        "aycuc.bond",
+        "bchgr.bond",
+        "bkimh.bond",
+        "cawjs.bond",
+        "cwnva.bond",
+        "fnwhg.bond",
+        "gpsrt.bond",
+        "koelw.bond",
+        "lhqvl.bond",
+        "lovlt.bond",
+        "mbion.bond",
+        "npohq.bond",
+        "pbztf.bond",
+        "qxbva.bond",
+        "rnnmv.bond",
+        "soncn.bond",
+        "tmvhk.bond",
+        "tsmih.bond",
+        "ufbmg.bond",
+        "xrqhn.bond",
+        "yahok.bond",
+        "yyfdg.bond",
+        "zdpts.bond"
+      ]
+    },
+    {
+      "ip": "207.207.210.23",
+      "count": 18,
+      "country": "US",
+      "domains": [
+        "aqvvi.bond",
+        "azsvo.bond",
+        "cflsq.bond",
+        "dnins.bond",
+        "drgih.bond",
+        "kyenk.bond",
+        "kzovj.bond",
+        "lgppg.bond",
+        "nfyzk.bond",
+        "oxswp.bond",
+        "plfrt.bond",
+        "pwnsv.bond",
+        "qlyog.bond",
+        "ryxqw.bond",
+        "tktyk.bond",
+        "ueegz.bond",
+        "vebot.bond",
+        "vthlb.bond"
+      ]
+    },
+    {
+      "ip": "207.207.210.36",
+      "count": 18,
+      "country": "US",
+      "domains": [
+        "bkwha.bond",
+        "bwcnh.bond",
+        "dkkwk.bond",
+        "etkjs.bond",
+        "fjxsv.bond",
+        "fucrf.bond",
+        "fuztb.bond",
+        "fxvmy.bond",
+        "goglq.bond",
+        "gvnpl.bond",
+        "ktinz.bond",
+        "nexzx.bond",
+        "nmatx.bond",
+        "stodq.bond",
+        "urniy.bond",
+        "vchjw.bond",
+        "vtfrv.bond",
+        "wlwex.bond"
+      ]
+    },
+    {
+      "ip": "207.207.210.107",
+      "count": 14,
+      "country": "US",
+      "domains": [
+        "aoypc.bond",
+        "banamex.buzz",
+        "cbbxq.bond",
+        "depbox.cfd",
+        "dz4k5r5t.buzz",
+        "fputc.bond",
+        "lordfilmnook.sbs",
+        "lordserials-4bin.icu",
+        "lordserials-4iv.icu",
+        "maxmare.cfd",
+        "mfzwx.bond",
+        "otqji.bond",
+        "usnuf.bond",
+        "ymisk.bond"
+      ]
+    },
+    {
+      "ip": "207.207.210.229",
+      "count": 11,
+      "country": "US",
+      "domains": [
+        "a1nxyibv.buzz",
+        "bkpgc.bond",
+        "cliff419.cyou",
+        "drumline.cfd",
+        "kingbilionzonlinemarketing.sbs",
+        "lorbserials96.icu",
+        "lordfilmgloss.cfd",
+        "lya4n2zf.buzz",
+        "rrmyn.bond",
+        "swwqu.bond",
+        "teachingfeeling.cfd"
+      ]
+    },
+    {
+      "ip": "188.114.97.3",
+      "count": 6,
+      "country": "",
+      "domains": [
+        "cpva1os0.buzz",
+        "en5whxi9.buzz",
+        "h32phzav.buzz",
+        "vk999game.sbs",
+        "voltra.buzz",
+        "zez3gv3w.buzz"
+      ]
+    },
     {
       "ip": "57.129.75.134",
       "count": 4,
@@ -14,24 +147,14 @@
       ]
     },
     {
-      "ip": "207.207.210.229",
+      "ip": "188.114.96.3",
       "count": 4,
-      "country": "US",
+      "country": "",
       "domains": [
-        "cliff419.cyou",
-        "drumline.cfd",
-        "kingbilionzonlinemarketing.sbs",
-        "lordfilmgloss.cfd"
-      ]
-    },
-    {
-      "ip": "207.207.210.107",
-      "count": 3,
-      "country": "US",
-      "domains": [
-        "depbox.cfd",
-        "lordfilmnook.sbs",
-        "maxmare.cfd"
+        "dmjivgyp.buzz",
+        "j3vyic8q.buzz",
+        "phanon-core.sbs",
+        "wm673pik.buzz"
       ]
     }
   ]

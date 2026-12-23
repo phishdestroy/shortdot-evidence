@@ -62,8 +62,8 @@ They were meant to be <i>counted.</i><br/>
 | `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 2 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
-| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 2 | — | $735,990 |
-| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 1 | — | $467,654 |
+| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 4 | — | $735,990 |
+| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 2 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
 
@@ -72,21 +72,22 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████          8 (34.8%)
-DE  ███████████████░░░          7 (30.4%)
-NL  ███████████████░░░          7 (30.4%)
-VN  ██░░░░░░░░░░░░░░░░          1 (4.3%)
+US  ██████████████████         89 (84.0%)
+DE  █░░░░░░░░░░░░░░░░░          8 (7.5%)
+NL  █░░░░░░░░░░░░░░░░░          7 (6.6%)
+TR  ░░░░░░░░░░░░░░░░░░          1 (0.9%)
+VN  ░░░░░░░░░░░░░░░░░░          1 (0.9%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-23` | 21,892 | **1.0×** |
+| `2026-12-23` | 34,072 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`access (35)` &middot; `portal (30)` &middot; `dia (30)` &middot; `hop (17)` &middot; `bonus (17)` &middot; `official (14)` &middot; `drift (10)` &middot; `sui (9)` &middot; `earn (9)` &middot; `connect (8)` &middot; `eos (7)` &middot; `support (6)` &middot; `harmony (6)` &middot; `skin (6)` &middot; `finance (5)`
+`access (91)` &middot; `portal (84)` &middot; `dia (55)` &middot; `hop (46)` &middot; `bonus (41)` &middot; `official (30)` &middot; `login (16)` &middot; `connect (15)` &middot; `neo (15)` &middot; `drift (14)` &middot; `tron (14)` &middot; `earn (13)` &middot; `eos (12)` &middot; `sui (12)` &middot; `fund (11)`
 
 ### 📥 Download Threat Intelligence
 
