@@ -233,15 +233,6 @@
       "omofundm.cyou",
       "omofundm.sbs"
     ],
-    "invest": [
-      "aiinvestment.cyou",
-      "astra-investissement.sbs",
-      "bruyerwealthaise-invest.sbs",
-      "investmentshow.icu",
-      "rylehaven-finara-invest.cyou",
-      "rylehaven-finara-invest.sbs",
-      "vrkfriendsandinvestmentsllc.buzz"
-    ],
     "connect": [
       "100percentcompletelyconnectedllc.buzz",
       "agriconnect.sbs",
@@ -250,6 +241,15 @@
       "hiddconnect.cfd",
       "job-connectonline.cfd",
       "seniorroleconnect.cfd"
+    ],
+    "invest": [
+      "aiinvestment.cyou",
+      "astra-investissement.sbs",
+      "bruyerwealthaise-invest.sbs",
+      "investmentshow.icu",
+      "rylehaven-finara-invest.cyou",
+      "rylehaven-finara-invest.sbs",
+      "vrkfriendsandinvestmentsllc.buzz"
     ],
     "zora": [
       "zorabee.cyou",
@@ -266,13 +266,6 @@
       "lesastar.cfd",
       "velastar.cfd"
     ],
-    "eos": [
-      "domsunceosijek.sbs",
-      "fideosmono.cfd",
-      "geoscry.icu",
-      "jugueteoso.cfd",
-      "ungaiteosellescissil.cfd"
-    ],
     "base": [
       "coinbasewithdrawal.sbs",
       "dailybase.icu",
@@ -280,17 +273,12 @@
       "se5base.icu",
       "stockbase.cfd"
     ],
-    "earn": [
-      "appearnme.sbs",
-      "earnmax.cyou",
-      "earnora.cyou",
-      "onlineearnbd.cyou"
-    ],
-    "secure": [
-      "bmo-secureaccess.cfd",
-      "cibc-secureaccess.sbs",
-      "desjardins-secureaccess.sbs",
-      "secure-portalaccess.sbs"
+    "eos": [
+      "domsunceosijek.sbs",
+      "fideosmono.cfd",
+      "geoscry.icu",
+      "jugueteoso.cfd",
+      "ungaiteosellescissil.cfd"
     ],
     "aura": [
       "laurazapato.cfd",
@@ -302,29 +290,26 @@
       "driftbridge.cfd",
       "slotokyodrift.cfd"
     ],
+    "earn": [
+      "appearnme.sbs",
+      "earnmax.cyou",
+      "earnora.cyou",
+      "onlineearnbd.cyou"
+    ],
     "lido": [
       "clalidowns.cfd",
       "lidogioco.sbs"
+    ],
+    "secure": [
+      "bmo-secureaccess.cfd",
+      "cibc-secureaccess.sbs",
+      "desjardins-secureaccess.sbs",
+      "secure-portalaccess.sbs"
     ],
     "service": [
       "der-druckservice.sbs",
       "eservicehearing.cyou",
       "maarten-bikeservice.sbs"
-    ],
-    "investment": [
-      "aiinvestment.cyou",
-      "investmentshow.icu",
-      "vrkfriendsandinvestmentsllc.buzz"
-    ],
-    "orca": [
-      "doctorcabra.cfd",
-      "gainorcapestre.sbs",
-      "orcafil.cyou"
-    ],
-    "karak": [
-      "beykarakoy.sbs",
-      "hannkarakoy.sbs",
-      "karakalemkirtasiye.sbs"
     ],
     "auth": [
       "massschneiderei-krautheim-hannover.sbs",
@@ -336,20 +321,35 @@
       "giftperk.sbs",
       "gifts-winters.cfd"
     ],
-    "case": [
-      "casebatle.sbs",
-      "caseer.icu",
-      "caseer.sbs"
-    ],
-    "launch": [
-      "akepiroflaunchanguis.cyou",
-      "career-launch.cfd",
-      "careerlaunch.cfd"
-    ],
     "stake": [
       "costakeramik.sbs",
       "stake8888.sbs",
       "stakea.bond"
+    ],
+    "transfer": [
+      "dsntransferwatch.cfd",
+      "e-transfer.cfd",
+      "lnterac-transfer0591852888.sbs"
+    ],
+    "maple": [
+      "maplebridge.cfd",
+      "maplebrooktrail.cfd",
+      "maplecache.cyou"
+    ],
+    "verify": [
+      "2verifymbti.icu",
+      "kleinverify.cfd",
+      "verifyintelrac.icu"
+    ],
+    "iota": [
+      "diotamuou.cfd",
+      "diotaua.cyou",
+      "nocentimauriziotappezziere.sbs"
+    ],
+    "orca": [
+      "doctorcabra.cfd",
+      "gainorcapestre.sbs",
+      "orcafil.cyou"
     ]
   }
 }

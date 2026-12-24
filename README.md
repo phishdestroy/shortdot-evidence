@@ -85,7 +85,7 @@ DE  ░░░░░░░░░░░░░░░░░░          1 (1.2%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`access (56)` &middot; `portal (54)` &middot; `hop (29)` &middot; `dia (25)` &middot; `bonus (24)` &middot; `official (16)` &middot; `login (12)` &middot; `tron (10)` &middot; `neo (10)` &middot; `fund (8)` &middot; `invest (7)` &middot; `connect (7)` &middot; `zora (6)` &middot; `astar (5)` &middot; `eos (5)`
+`access (56)` &middot; `portal (54)` &middot; `hop (29)` &middot; `dia (25)` &middot; `bonus (24)` &middot; `official (16)` &middot; `login (12)` &middot; `tron (10)` &middot; `neo (10)` &middot; `fund (8)` &middot; `connect (7)` &middot; `invest (7)` &middot; `zora (6)` &middot; `astar (5)` &middot; `base (5)`
 
 ### 📥 Download Threat Intelligence
 
