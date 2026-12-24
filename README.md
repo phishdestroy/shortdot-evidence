@@ -72,20 +72,25 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         81 (97.6%)
-TR  ░░░░░░░░░░░░░░░░░░          1 (1.2%)
-DE  ░░░░░░░░░░░░░░░░░░          1 (1.2%)
+US  ██████████████████        129 (43.1%)
+HK  █████████░░░░░░░░░         66 (22.1%)
+CL  ███░░░░░░░░░░░░░░░         26 (8.7%)
+CN  ██░░░░░░░░░░░░░░░░         18 (6.0%)
+SC  ██░░░░░░░░░░░░░░░░         18 (6.0%)
+SG  ░░░░░░░░░░░░░░░░░░          5 (1.7%)
+NL  ░░░░░░░░░░░░░░░░░░          5 (1.7%)
+JP  ░░░░░░░░░░░░░░░░░░          4 (1.3%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-24` | 12,180 | **1.0×** |
+| `2026-12-24` | 29,022 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`access (56)` &middot; `portal (54)` &middot; `hop (29)` &middot; `dia (25)` &middot; `bonus (24)` &middot; `official (16)` &middot; `login (12)` &middot; `tron (10)` &middot; `neo (10)` &middot; `fund (8)` &middot; `connect (7)` &middot; `invest (7)` &middot; `zora (6)` &middot; `astar (5)` &middot; `base (5)`
+`portal (72)` &middot; `dia (66)` &middot; `access (59)` &middot; `hop (57)` &middot; `bonus (39)` &middot; `tron (30)` &middot; `official (28)` &middot; `sui (24)` &middot; `login (24)` &middot; `neo (18)` &middot; `connect (17)` &middot; `eos (13)` &middot; `invest (12)` &middot; `fund (11)` &middot; `maple (11)`
 
 ### 📥 Download Threat Intelligence
 
