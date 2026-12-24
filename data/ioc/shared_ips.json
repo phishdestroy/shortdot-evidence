@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23",
-  "count": 8,
+  "generated": "2026-12-24",
+  "count": 7,
   "ips": [
     {
       "ip": "207.207.210.50",
@@ -85,19 +85,16 @@
     },
     {
       "ip": "207.207.210.107",
-      "count": 14,
+      "count": 11,
       "country": "US",
       "domains": [
         "aoypc.bond",
         "banamex.buzz",
         "cbbxq.bond",
-        "depbox.cfd",
         "dz4k5r5t.buzz",
         "fputc.bond",
-        "lordfilmnook.sbs",
         "lordserials-4bin.icu",
         "lordserials-4iv.icu",
-        "maxmare.cfd",
         "mfzwx.bond",
         "otqji.bond",
         "usnuf.bond",
@@ -106,16 +103,12 @@
     },
     {
       "ip": "207.207.210.229",
-      "count": 11,
+      "count": 7,
       "country": "US",
       "domains": [
         "a1nxyibv.buzz",
         "bkpgc.bond",
-        "cliff419.cyou",
-        "drumline.cfd",
-        "kingbilionzonlinemarketing.sbs",
         "lorbserials96.icu",
-        "lordfilmgloss.cfd",
         "lya4n2zf.buzz",
         "rrmyn.bond",
         "swwqu.bond",
@@ -136,24 +129,12 @@
       ]
     },
     {
-      "ip": "57.129.75.134",
-      "count": 4,
-      "country": "DE",
-      "domains": [
-        "anjayy.icu",
-        "asoyy.cfd",
-        "gaycorr.cfd",
-        "jwancok.cfd"
-      ]
-    },
-    {
       "ip": "188.114.96.3",
-      "count": 4,
+      "count": 3,
       "country": "",
       "domains": [
         "dmjivgyp.buzz",
         "j3vyic8q.buzz",
-        "phanon-core.sbs",
         "wm673pik.buzz"
       ]
     }
