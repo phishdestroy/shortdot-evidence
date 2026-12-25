@@ -90,7 +90,7 @@ JP  █░░░░░░░░░░░░░░░░░          4 (1.9%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (41)` &middot; `hop (28)` &middot; `sui (21)` &middot; `tron (20)` &middot; `portal (18)` &middot; `bonus (15)` &middot; `login (12)` &middot; `official (12)` &middot; `connect (10)` &middot; `maple (8)` &middot; `eos (8)` &middot; `neo (8)` &middot; `aurora (6)` &middot; `drift (6)` &middot; `taiko (5)`
+`dia (41)` &middot; `hop (28)` &middot; `sui (21)` &middot; `tron (20)` &middot; `portal (18)` &middot; `bonus (15)` &middot; `official (12)` &middot; `login (12)` &middot; `connect (10)` &middot; `eos (8)` &middot; `neo (8)` &middot; `maple (8)` &middot; `aurora (6)` &middot; `drift (6)` &middot; `invest (5)`
 
 ### 📥 Download Threat Intelligence
 

@@ -137,20 +137,6 @@
       "top-bonus.sbs",
       "vip-bonusy.sbs"
     ],
-    "login": [
-      "alexislogin.bond",
-      "asiatogel88login.bond",
-      "badak178login.bond",
-      "kleinlogin.cfd",
-      "kleinlogin.sbs",
-      "kvtotologin.bond",
-      "login-best.sbs",
-      "olxtotologin.bond",
-      "olxtotologinid.bond",
-      "online-login.sbs",
-      "rupiahtotologin.bond",
-      "wdboslogin.bond"
-    ],
     "official": [
       "dvrg72-official.icu",
       "frierenofficialjp.cyou",
@@ -165,6 +151,20 @@
       "sait-official-93.sbs",
       "soraofficialjp.cyou"
     ],
+    "login": [
+      "alexislogin.bond",
+      "asiatogel88login.bond",
+      "badak178login.bond",
+      "kleinlogin.cfd",
+      "kleinlogin.sbs",
+      "kvtotologin.bond",
+      "login-best.sbs",
+      "olxtotologin.bond",
+      "olxtotologinid.bond",
+      "online-login.sbs",
+      "rupiahtotologin.bond",
+      "wdboslogin.bond"
+    ],
     "connect": [
       "career-connect.cfd",
       "careerconnect.cfd",
@@ -176,16 +176,6 @@
       "talentconnect.cfd",
       "techconnect.sbs",
       "upconnectme.buzz"
-    ],
-    "maple": [
-      "maple-moon-cafe.buzz",
-      "mapleisle.cyou",
-      "mapleport.sbs",
-      "maplerun.cyou",
-      "mapletide.cyou",
-      "maplewebsite.icu",
-      "north-maple-studio-1989.sbs",
-      "wingmaple.bond"
     ],
     "eos": [
       "hindisexxxxvideos.cfd",
@@ -207,6 +197,16 @@
       "oneononesexchat.sbs",
       "tneo2s6.sbs"
     ],
+    "maple": [
+      "maple-moon-cafe.buzz",
+      "mapleisle.cyou",
+      "mapleport.sbs",
+      "maplerun.cyou",
+      "mapletide.cyou",
+      "maplewebsite.icu",
+      "north-maple-studio-1989.sbs",
+      "wingmaple.bond"
+    ],
     "aurora": [
       "auroracast.cyou",
       "aurorapersonspeed77.sbs",
@@ -216,13 +216,6 @@
       "adrift.icu",
       "driftmole.icu",
       "driftpeach.buzz"
-    ],
-    "taiko": [
-      "taikongchongqi.bond",
-      "taikongjixing.bond",
-      "taikonglutu.bond",
-      "taikongmigong.bond",
-      "taikongweiji.bond"
     ],
     "invest": [
       "investinsightlab.sbs",
@@ -238,15 +231,12 @@
       "wiseoak.bond",
       "wisetrail.bond"
     ],
-    "customer": [
-      "dgcustomerfirst.buzz",
-      "pragmatic004customer.cfd"
-    ],
-    "ondo": [
-      "hondototo.bond",
-      "london69.bond",
-      "londonslot.bond",
-      "pondoke.cfd"
+    "taiko": [
+      "taikongchongqi.bond",
+      "taikongjixing.bond",
+      "taikonglutu.bond",
+      "taikongmigong.bond",
+      "taikongweiji.bond"
     ],
     "prize": [
       "flash-prize365.icu",
@@ -254,11 +244,25 @@
       "mirror-prize.sbs",
       "singaporeprize.bond"
     ],
-    "snapchat": [
-      "freesnapchatsexting.sbs",
-      "sextingonsnapchat.buzz",
-      "sextingsnapchat.cyou",
-      "snapchatsext.cyou"
+    "shiba": [
+      "shibasuidelvxing.bond",
+      "shibasuideqingge.bond",
+      "shibasuideriji.bond",
+      "shibasuideyu.bond"
+    ],
+    "ondo": [
+      "hondototo.bond",
+      "london69.bond",
+      "londonslot.bond",
+      "pondoke.cfd"
+    ],
+    "support": [
+      "connectsupport.sbs",
+      "paypal-support.cyou"
+    ],
+    "customer": [
+      "dgcustomerfirst.buzz",
+      "pragmatic004customer.cfd"
     ],
     "zoom": [
       "marcazoom.cfd",
@@ -266,17 +270,11 @@
       "zooma753.buzz",
       "zoomazerkalo214.buzz"
     ],
-    "meme": [
-      "gzmemeleye.buzz",
-      "memektoto.bond",
-      "memetogelh.cfd",
-      "memetotoh.cfd"
-    ],
-    "plume": [
-      "plumecoral.bond",
-      "plumefern.cyou",
-      "plumeglade.bond",
-      "plumehazel.cyou"
+    "flint": [
+      "amberflint.bond",
+      "flintroyal.cyou",
+      "flintsharp.cyou",
+      "polarflint.cyou"
     ],
     "auth": [
       "auth-service-check.icu",
@@ -284,35 +282,35 @@
       "leuauth.icu",
       "monetaryauthority.sbs"
     ],
-    "kraken": [
-      "kraken-magazin.sbs",
-      "krakenshops.sbs",
-      "krakenstor.sbs",
-      "krakenvideostor.sbs"
-    ],
     "xlm": [
       "abc23xlm5mno-jkhs.cyou",
       "abc7856tuv-vwxlm.cyou",
       "cdsd17fxlm.icu",
       "wxyrsxlmtlmn-cd6f.cyou"
     ],
-    "flint": [
-      "amberflint.bond",
-      "flintroyal.cyou",
-      "flintsharp.cyou",
-      "polarflint.cyou"
-    ],
-    "shiba": [
-      "shibasuidelvxing.bond",
-      "shibasuideqingge.bond",
-      "shibasuideriji.bond",
-      "shibasuideyu.bond"
-    ],
     "gaming": [
       "duogaming.bond",
       "lapakgaming.bond",
       "opelgaming.bond",
       "sobatgaming.bond"
+    ],
+    "snapchat": [
+      "freesnapchatsexting.sbs",
+      "sextingonsnapchat.buzz",
+      "sextingsnapchat.cyou",
+      "snapchatsext.cyou"
+    ],
+    "plume": [
+      "plumecoral.bond",
+      "plumefern.cyou",
+      "plumeglade.bond",
+      "plumehazel.cyou"
+    ],
+    "kraken": [
+      "kraken-magazin.sbs",
+      "krakenshops.sbs",
+      "krakenstor.sbs",
+      "krakenvideostor.sbs"
     ]
   }
 }
