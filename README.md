@@ -59,11 +59,11 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
-| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
-| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 0 | — | $467,654 |
+| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 1 | — | $735,990 |
+| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 1 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
 
@@ -72,25 +72,25 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-HK  ██████████████████         66 (30.6%)
-US  █████████████░░░░░         48 (22.2%)
-CL  ███████░░░░░░░░░░░         26 (12.0%)
-CN  ████░░░░░░░░░░░░░░         18 (8.3%)
-SC  ████░░░░░░░░░░░░░░         18 (8.3%)
+HK  ██████████████████         66 (30.0%)
+US  ██████████████░░░░         52 (23.6%)
+CL  ███████░░░░░░░░░░░         26 (11.8%)
+CN  ████░░░░░░░░░░░░░░         18 (8.2%)
+SC  ████░░░░░░░░░░░░░░         18 (8.2%)
 SG  █░░░░░░░░░░░░░░░░░          5 (2.3%)
 NL  █░░░░░░░░░░░░░░░░░          5 (2.3%)
-JP  █░░░░░░░░░░░░░░░░░          4 (1.9%)
+JP  █░░░░░░░░░░░░░░░░░          4 (1.8%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-25` | 16,842 | **1.0×** |
+| `2026-12-25` | 45,072 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (41)` &middot; `hop (28)` &middot; `sui (21)` &middot; `tron (20)` &middot; `portal (18)` &middot; `bonus (15)` &middot; `official (12)` &middot; `login (12)` &middot; `connect (10)` &middot; `eos (8)` &middot; `neo (8)` &middot; `maple (8)` &middot; `aurora (6)` &middot; `drift (6)` &middot; `invest (5)`
+`dia (72)` &middot; `hop (54)` &middot; `tron (36)` &middot; `bonus (33)` &middot; `sui (28)` &middot; `portal (28)` &middot; `alert (18)` &middot; `maple (17)` &middot; `official (16)` &middot; `neo (16)` &middot; `login (15)` &middot; `eos (13)` &middot; `connect (11)` &middot; `prize (10)` &middot; `flint (10)`
 
 ### 📥 Download Threat Intelligence
 
