@@ -82,6 +82,16 @@
       "casinoclubbonus248.buzz",
       "kazino-bonusy.sbs"
     ],
+    "tron": [
+      "casinok-strong.buzz",
+      "eyestrong.cfd",
+      "ktronb1.bond",
+      "tron-1ink.icu",
+      "tron1ink-app.icu",
+      "tron1ink.icu",
+      "troncheck.sbs",
+      "tronlink-wallet.icu"
+    ],
     "alert": [
       "alertkyrolab.sbs",
       "claim-alert-verify-esl-org.cfd",
@@ -92,15 +102,12 @@
       "esl-org-text-alert.sbs",
       "esl-text-alert.sbs"
     ],
-    "tron": [
-      "casinok-strong.buzz",
-      "eyestrong.cfd",
-      "ktronb1.bond",
-      "tron-1ink.icu",
-      "tron1ink-app.icu",
-      "tron1ink.icu",
-      "troncheck.sbs",
-      "tronlink-wallet.icu"
+    "portal": [
+      "abitur-klimamietportal.buzz",
+      "healthportal.buzz",
+      "pokerdomofportal55.buzz",
+      "portal-zerkalo.sbs",
+      "turkmenportal.cfd"
     ],
     "verify": [
       "claim-alert-verify-esl-org.cfd",
@@ -114,13 +121,6 @@
       "seller-hub-verify.icu",
       "verifycenter.buzz"
     ],
-    "portal": [
-      "abitur-klimamietportal.buzz",
-      "healthportal.buzz",
-      "pokerdomofportal55.buzz",
-      "portal-zerkalo.sbs",
-      "turkmenportal.cfd"
-    ],
     "maple": [
       "mapleflint.bond",
       "maplelilac.bond",
@@ -131,16 +131,6 @@
       "maplestorm.cyou",
       "pinemaple.bond",
       "ridgemaple.cyou"
-    ],
-    "claim": [
-      "claim-alert-verify-esl-org.cfd",
-      "claim-alert-verify-esl-org.sbs",
-      "claim-alert-verify-esl.cfd",
-      "claim-alert-verify-esl.sbs",
-      "esl-org-msg-claim-verify.cfd",
-      "esl-org-msg-claim-verify.sbs",
-      "esl-org-txt-claim-verify.cfd",
-      "esl-org-txt-claim-verify.sbs"
     ],
     "neo": [
       "bneob2c.bond",
@@ -162,6 +152,16 @@
       "tokenp0cket-dl.icu",
       "tokenp0cket.icu"
     ],
+    "claim": [
+      "claim-alert-verify-esl-org.cfd",
+      "claim-alert-verify-esl-org.sbs",
+      "claim-alert-verify-esl.cfd",
+      "claim-alert-verify-esl.sbs",
+      "esl-org-msg-claim-verify.cfd",
+      "esl-org-msg-claim-verify.sbs",
+      "esl-org-txt-claim-verify.cfd",
+      "esl-org-txt-claim-verify.sbs"
+    ],
     "sui": [
       "4fsuij7v.cfd",
       "dsuiiaz.cyou",
@@ -171,6 +171,14 @@
       "sv55suia.cfd",
       "trezor-suite.sbs"
     ],
+    "prize": [
+      "gold-prize.sbs",
+      "prize-aktualnoe.sbs",
+      "prize-avtomaty.sbs",
+      "prize-azart.sbs",
+      "prize-klub.sbs",
+      "prize-star.sbs"
+    ],
     "access": [
       "leetaccess.cfd",
       "lucky-access.sbs",
@@ -178,6 +186,11 @@
       "mostbet-access295.cyou",
       "mostbet-access725.cfd",
       "zal-access.sbs"
+    ],
+    "gmx": [
+      "481mfgmx.cyou",
+      "pinup-zgmx.cfd",
+      "vogmxto.icu"
     ],
     "rug": [
       "bvwrugd.cfd",
@@ -187,19 +200,6 @@
       "rugghfgm.cyou",
       "vs1srug.bond"
     ],
-    "prize": [
-      "gold-prize.sbs",
-      "prize-aktualnoe.sbs",
-      "prize-avtomaty.sbs",
-      "prize-azart.sbs",
-      "prize-klub.sbs",
-      "prize-star.sbs"
-    ],
-    "gmx": [
-      "481mfgmx.cyou",
-      "pinup-zgmx.cfd",
-      "vogmxto.icu"
-    ],
     "flint": [
       "brightflint.cyou",
       "flintbrooktrekking.cyou",
@@ -208,19 +208,12 @@
       "mapleflint.bond",
       "velvetflint.bond"
     ],
-    "eos": [
-      "1eostqr1.cfd",
-      "eostexah029univeserva.sbs",
-      "teosbet.bond",
-      "teosbet.cyou",
-      "videoship.cfd"
-    ],
-    "earn": [
-      "earnix.bond",
-      "englishlearn.bond",
-      "mahimearning.bond",
-      "mahimearning.cyou",
-      "studentlearning.icu"
+    "wise": [
+      "canyonwise49.cyou",
+      "pebblewise.cyou",
+      "summitwise.cyou",
+      "wisehaven.bond",
+      "wiseledge.cyou"
     ],
     "base": [
       "solvbase.bond",
@@ -229,6 +222,13 @@
       "trip82co-base.cfd",
       "trip82co-base.sbs"
     ],
+    "earn": [
+      "earnix.bond",
+      "englishlearn.bond",
+      "mahimearning.bond",
+      "mahimearning.cyou",
+      "studentlearning.icu"
+    ],
     "join": [
       "ashleysjoincall.cfd",
       "ashleysjoinmeeting.cfd",
@@ -236,18 +236,42 @@
       "jointerr.sbs",
       "joinzoomcall.sbs"
     ],
-    "wise": [
-      "canyonwise49.cyou",
-      "pebblewise.cyou",
-      "summitwise.cyou",
-      "wisehaven.bond",
-      "wiseledge.cyou"
+    "eos": [
+      "1eostqr1.cfd",
+      "eostexah029univeserva.sbs",
+      "teosbet.bond",
+      "teosbet.cyou",
+      "videoship.cfd"
+    ],
+    "fund": [
+      "fundssalary.icu",
+      "fundssilver.icu",
+      "taxrefund.cyou",
+      "taxrefund2027.bond"
     ],
     "quest": [
       "oursidequest.icu",
       "quizquest.cfd",
       "talentquest.cfd",
       "topquestxmas.cfd"
+    ],
+    "cs2": [
+      "bcbacs2h.cfd",
+      "cs2twitch.sbs",
+      "ty68cs2.cfd",
+      "vcs2eo4w.cyou"
+    ],
+    "xrp": [
+      "42xrpf2f.cfd",
+      "uf2q8xrp.cfd",
+      "xrprrd6.bond",
+      "ywlrxrp.cfd"
+    ],
+    "official": [
+      "lucky-official.sbs",
+      "official-top.sbs",
+      "rezonofficial47.buzz",
+      "site-official.sbs"
     ],
     "okx": [
       "f4zokxww.cfd",
@@ -266,30 +290,6 @@
       "hackcapital.buzz",
       "nexusfinancecapital.sbs",
       "zencapitals.sbs"
-    ],
-    "fund": [
-      "fundssalary.icu",
-      "fundssilver.icu",
-      "taxrefund.cyou",
-      "taxrefund2027.bond"
-    ],
-    "xrp": [
-      "42xrpf2f.cfd",
-      "uf2q8xrp.cfd",
-      "xrprrd6.bond",
-      "ywlrxrp.cfd"
-    ],
-    "bnb": [
-      "03bnblht.bond",
-      "cqxndbnb.cyou",
-      "kd4lbnbw.cfd",
-      "qbnbm.icu"
-    ],
-    "cs2": [
-      "bcbacs2h.cfd",
-      "cs2twitch.sbs",
-      "ty68cs2.cfd",
-      "vcs2eo4w.cyou"
     ]
   }
 }
