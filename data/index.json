@@ -927,6 +927,13 @@
       "revenue_wholesale": 100326.55,
       "icann_fees": 11268.0,
       "path": "data/new/2026/12/2026-12-25.txt"
+    },
+    {
+      "date": "2026-12-26",
+      "count": 28230,
+      "revenue_wholesale": 66021.45,
+      "icann_fees": 7057.5,
+      "path": "data/new/2026/12/2026-12-26.txt"
     }
   ],
   "total_domains": 4634540,
@@ -1038,7 +1045,7 @@
   "pct_gt_1yr": 0,
   "pct_gt_2yr": 0,
   "catch_age_buckets": {
-    "same_day": 45072,
+    "same_day": 28230,
     "within_week": 0,
     "within_month": 0,
     "older": 0
@@ -1047,42 +1054,42 @@
   "fresh_pct": 100.0,
   "burst_days": [
     {
-      "date": "2026-12-25",
-      "count": 45072,
+      "date": "2026-12-26",
+      "count": 28230,
       "x_avg": 1.0
     }
   ],
   "brand_heatmap": {
-    "dia": 72,
-    "hop": 54,
-    "tron": 36,
-    "bonus": 33,
-    "sui": 28,
-    "portal": 28,
-    "alert": 18,
-    "maple": 17,
-    "official": 16,
-    "neo": 16,
-    "login": 15,
-    "eos": 13,
-    "connect": 11,
-    "prize": 10,
-    "flint": 10,
-    "wise": 10,
+    "dia": 31,
+    "hop": 26,
+    "bonus": 18,
+    "alert": 16,
+    "tron": 16,
     "verify": 10,
-    "access": 9,
-    "token": 9,
-    "drift": 8,
-    "rug": 8,
+    "portal": 10,
+    "maple": 9,
     "claim": 8,
-    "join": 8,
-    "earn": 8,
-    "aurora": 8,
-    "gmx": 8,
-    "fund": 7,
-    "gift": 6,
-    "base": 6,
-    "quest": 6
+    "neo": 8,
+    "token": 8,
+    "sui": 7,
+    "access": 6,
+    "rug": 6,
+    "prize": 6,
+    "gmx": 6,
+    "flint": 6,
+    "eos": 5,
+    "earn": 5,
+    "base": 5,
+    "join": 5,
+    "wise": 5,
+    "quest": 4,
+    "okx": 4,
+    "defi": 4,
+    "capital": 4,
+    "fund": 4,
+    "xrp": 4,
+    "bnb": 4,
+    "cs2": 4
   },
   "unranked_pct": 100.0,
   "ranked_count": 1,
@@ -1091,5 +1098,5 @@
   "legit_count": 0,
   "serial_email_count": 0,
   "legit_ratio_pct": 0.0,
-  "last_updated": "2026-12-25"
+  "last_updated": "2026-12-26"
 }

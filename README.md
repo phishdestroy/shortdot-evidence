@@ -39,7 +39,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-25`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-26`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -72,25 +72,18 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-HK  ██████████████████         66 (30.0%)
-US  ██████████████░░░░         52 (23.6%)
-CL  ███████░░░░░░░░░░░         26 (11.8%)
-CN  ████░░░░░░░░░░░░░░         18 (8.2%)
-SC  ████░░░░░░░░░░░░░░         18 (8.2%)
-SG  █░░░░░░░░░░░░░░░░░          5 (2.3%)
-NL  █░░░░░░░░░░░░░░░░░          5 (2.3%)
-JP  █░░░░░░░░░░░░░░░░░          4 (1.8%)
+US  ██████████████████          4 (100.0%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-25` | 45,072 | **1.0×** |
+| `2026-12-26` | 28,230 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (72)` &middot; `hop (54)` &middot; `tron (36)` &middot; `bonus (33)` &middot; `sui (28)` &middot; `portal (28)` &middot; `alert (18)` &middot; `maple (17)` &middot; `official (16)` &middot; `neo (16)` &middot; `login (15)` &middot; `eos (13)` &middot; `connect (11)` &middot; `prize (10)` &middot; `flint (10)`
+`dia (31)` &middot; `hop (26)` &middot; `bonus (18)` &middot; `alert (16)` &middot; `tron (16)` &middot; `verify (10)` &middot; `portal (10)` &middot; `maple (9)` &middot; `claim (8)` &middot; `neo (8)` &middot; `token (8)` &middot; `sui (7)` &middot; `access (6)` &middot; `rug (6)` &middot; `prize (6)`
 
 ### 📥 Download Threat Intelligence
 
