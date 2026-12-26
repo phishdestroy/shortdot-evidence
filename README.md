@@ -84,7 +84,7 @@ PL  ███████░░░░░░░░░░░          2 (28.6%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (44)` &middot; `hop (36)` &middot; `bonus (28)` &middot; `tron (20)` &middot; `portal (20)` &middot; `alert (18)` &middot; `maple (17)` &middot; `wise (16)` &middot; `neo (15)` &middot; `earn (14)` &middot; `token (11)` &middot; `flint (11)` &middot; `sui (11)` &middot; `verify (10)` &middot; `gmx (10)`
+`dia (44)` &middot; `hop (36)` &middot; `bonus (28)` &middot; `portal (20)` &middot; `tron (20)` &middot; `alert (18)` &middot; `maple (17)` &middot; `wise (16)` &middot; `neo (15)` &middot; `earn (14)` &middot; `token (11)` &middot; `flint (11)` &middot; `sui (11)` &middot; `gmx (10)` &middot; `verify (10)`
 
 ### 📥 Download Threat Intelligence
 
