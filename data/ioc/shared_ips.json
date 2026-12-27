@@ -1,39 +1,5 @@
 {
-  "generated": "2026-12-26",
-  "count": 3,
-  "ips": [
-    {
-      "ip": "188.114.97.3",
-      "count": 5,
-      "country": "",
-      "domains": [
-        "casrmshave.sbs",
-        "coasthealthapp.sbs",
-        "coasthealthcare.sbs",
-        "coasthealthcenter.sbs",
-        "eke49m29.buzz"
-      ]
-    },
-    {
-      "ip": "188.114.96.3",
-      "count": 4,
-      "country": "",
-      "domains": [
-        "5cs55sds.buzz",
-        "alvee8l4.buzz",
-        "ord4dx29.buzz",
-        "wyzetalk.buzz"
-      ]
-    },
-    {
-      "ip": "207.207.210.107",
-      "count": 3,
-      "country": "US",
-      "domains": [
-        "konutsahibioluyoruz.sbs",
-        "kovalenko.cyou",
-        "xfy4u395.buzz"
-      ]
-    }
-  ]
+  "generated": "2026-12-27",
+  "count": 0,
+  "ips": []
 }

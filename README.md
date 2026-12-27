@@ -39,7 +39,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-26`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-27`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -59,11 +59,11 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
-| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 2 | — | $735,990 |
-| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 1 | — | $467,654 |
+| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 1 | — | $735,990 |
+| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 0 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
 
@@ -72,19 +72,19 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████          5 (71.4%)
-PL  ███████░░░░░░░░░░░          2 (28.6%)
+PL  ██████████████████          2 (66.7%)
+US  █████████░░░░░░░░░          1 (33.3%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-26` | 43,526 | **1.0×** |
+| `2026-12-27` | 15,296 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (44)` &middot; `hop (36)` &middot; `bonus (28)` &middot; `portal (20)` &middot; `tron (20)` &middot; `alert (18)` &middot; `maple (17)` &middot; `wise (16)` &middot; `neo (15)` &middot; `earn (14)` &middot; `token (11)` &middot; `flint (11)` &middot; `sui (11)` &middot; `gmx (10)` &middot; `verify (10)`
+`dia (13)` &middot; `wise (11)` &middot; `hop (10)` &middot; `bonus (10)` &middot; `portal (10)` &middot; `earn (9)` &middot; `maple (8)` &middot; `neo (7)` &middot; `iron (7)` &middot; `service (6)` &middot; `flint (5)` &middot; `crypto (5)` &middot; `defi (4)` &middot; `tron (4)` &middot; `sui (4)`
 
 ### 📥 Download Threat Intelligence
 
