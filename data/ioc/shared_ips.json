@@ -1,5 +1,48 @@
 {
   "generated": "2026-12-27",
-  "count": 0,
-  "ips": []
+  "count": 4,
+  "ips": [
+    {
+      "ip": "188.114.97.3",
+      "count": 4,
+      "country": "",
+      "domains": [
+        "feimaoyun.sbs",
+        "feiniaoyun.sbs",
+        "ms5yy606x.buzz",
+        "xlxizrkv.buzz"
+      ]
+    },
+    {
+      "ip": "45.197.20.6",
+      "count": 4,
+      "country": "SG",
+      "domains": [
+        "reeltube.sbs",
+        "royal99.cfd",
+        "royal99.cyou",
+        "royal99.sbs"
+      ]
+    },
+    {
+      "ip": "188.114.96.3",
+      "count": 3,
+      "country": "",
+      "domains": [
+        "d7owlvp6e.buzz",
+        "dageyun.sbs",
+        "yifenjichang.sbs"
+      ]
+    },
+    {
+      "ip": "207.207.210.107",
+      "count": 3,
+      "country": "US",
+      "domains": [
+        "konutsahibioluyoruz.sbs",
+        "t5284.icu",
+        "yiyuanjichang.sbs"
+      ]
+    }
+  ]
 }
