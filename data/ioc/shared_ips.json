@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27",
-  "count": 4,
+  "generated": "2026-12-28",
+  "count": 3,
   "ips": [
     {
       "ip": "188.114.97.3",
@@ -32,16 +32,6 @@
         "d7owlvp6e.buzz",
         "dageyun.sbs",
         "yifenjichang.sbs"
-      ]
-    },
-    {
-      "ip": "207.207.210.107",
-      "count": 3,
-      "country": "US",
-      "domains": [
-        "konutsahibioluyoruz.sbs",
-        "t5284.icu",
-        "yiyuanjichang.sbs"
       ]
     }
   ]

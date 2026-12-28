@@ -39,7 +39,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-27`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-28`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -62,7 +62,7 @@ They were meant to be <i>counted.</i><br/>
 | `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
-| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 3 | — | $735,990 |
+| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 2 | — | $735,990 |
 | `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 3 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
@@ -72,22 +72,21 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████          8 (50.0%)
-SG  ██████░░░░░░░░░░░░          3 (18.8%)
-SC  ████░░░░░░░░░░░░░░          2 (12.5%)
-PL  ████░░░░░░░░░░░░░░          2 (12.5%)
-HK  ██░░░░░░░░░░░░░░░░          1 (6.2%)
+US  ██████████████████          7 (53.8%)
+SG  ███████░░░░░░░░░░░          3 (23.1%)
+SC  █████░░░░░░░░░░░░░          2 (15.4%)
+HK  ██░░░░░░░░░░░░░░░░          1 (7.7%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-27` | 38,967 | **1.0×** |
+| `2026-12-28` | 23,671 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (38)` &middot; `claim (25)` &middot; `bonus (25)` &middot; `portal (24)` &middot; `maple (22)` &middot; `hop (20)` &middot; `sui (19)` &middot; `alert (18)` &middot; `wise (18)` &middot; `neo (16)` &middot; `claims (15)` &middot; `lido (14)` &middot; `service (14)` &middot; `gmx (14)` &middot; `iron (12)`
+`dia (25)` &middot; `claim (24)` &middot; `alert (16)` &middot; `claims (15)` &middot; `bonus (15)` &middot; `sui (15)` &middot; `portal (14)` &middot; `maple (14)` &middot; `lido (12)` &middot; `verify (11)` &middot; `login (10)` &middot; `gmx (10)` &middot; `hop (10)` &middot; `neo (9)` &middot; `service (8)`
 
 ### 📥 Download Threat Intelligence
 
