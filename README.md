@@ -86,7 +86,7 @@ HK  ██░░░░░░░░░░░░░░░░          1 (7.7%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (25)` &middot; `claim (24)` &middot; `alert (16)` &middot; `claims (15)` &middot; `bonus (15)` &middot; `sui (15)` &middot; `portal (14)` &middot; `maple (14)` &middot; `lido (12)` &middot; `verify (11)` &middot; `login (10)` &middot; `gmx (10)` &middot; `hop (10)` &middot; `neo (9)` &middot; `service (8)`
+`dia (25)` &middot; `claim (24)` &middot; `alert (16)` &middot; `sui (15)` &middot; `bonus (15)` &middot; `claims (15)` &middot; `maple (14)` &middot; `portal (14)` &middot; `lido (12)` &middot; `verify (11)` &middot; `hop (10)` &middot; `login (10)` &middot; `gmx (10)` &middot; `neo (9)` &middot; `service (8)`
 
 ### 📥 Download Threat Intelligence
 

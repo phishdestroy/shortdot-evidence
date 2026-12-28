@@ -64,22 +64,22 @@
       "esl-online-claims-alert.sbs",
       "tutoralertbuckeen.cyou"
     ],
-    "claims": [
-      "alerts-claims-verify-esl-org.cfd",
-      "alerts-claims-verify-esl-org.sbs",
-      "claims-verify-esl-org.cfd",
-      "esl-claims-text.cfd",
-      "esl-claims-text.sbs",
-      "esl-online-claims-alert.cfd",
-      "esl-online-claims-alert.sbs",
-      "esl-online-claims-text.cfd",
-      "esl-online-claims-text.sbs",
-      "esl-org-claims-msg.cfd",
-      "esl-org-claims-msg.sbs",
-      "esl-org-claims-text.cfd",
-      "esl-org-claims-text.sbs",
-      "esl-org-claims-verify.cfd",
-      "esl-org-claims-verify.sbs"
+    "sui": [
+      "bailusuixiang.sbs",
+      "chaolusuibi.sbs",
+      "chunrisuixiang.sbs",
+      "chunyusuibi.sbs",
+      "chushusuixiang.sbs",
+      "dongzhisuixiang.sbs",
+      "haifengsuibi.sbs",
+      "jingzhesuixiang.sbs",
+      "liuyunsuibi.sbs",
+      "lixiasuixiang.sbs",
+      "luoxuesuibi.sbs",
+      "qiufengsuibi.sbs",
+      "xiaomansuixiang.sbs",
+      "xiaoyusuibi.sbs",
+      "xingguangsuibi.sbs"
     ],
     "bonus": [
       "casinobonus26.buzz",
@@ -98,31 +98,22 @@
       "casinobonusu9-amp.cfd",
       "ybonus.cfd"
     ],
-    "sui": [
-      "bailusuixiang.sbs",
-      "chaolusuibi.sbs",
-      "chunrisuixiang.sbs",
-      "chunyusuibi.sbs",
-      "chushusuixiang.sbs",
-      "dongzhisuixiang.sbs",
-      "haifengsuibi.sbs",
-      "jingzhesuixiang.sbs",
-      "liuyunsuibi.sbs",
-      "lixiasuixiang.sbs",
-      "luoxuesuibi.sbs",
-      "qiufengsuibi.sbs",
-      "xiaomansuixiang.sbs",
-      "xiaoyusuibi.sbs",
-      "xingguangsuibi.sbs"
-    ],
-    "portal": [
-      "dragonmoneyofportal96.sbs",
-      "serviceportals.bond",
-      "serviceportals.cfd",
-      "serviceportals.cyou",
-      "serviceportals.icu",
-      "serviceportals.qpon",
-      "serviceportals.sbs"
+    "claims": [
+      "alerts-claims-verify-esl-org.cfd",
+      "alerts-claims-verify-esl-org.sbs",
+      "claims-verify-esl-org.cfd",
+      "esl-claims-text.cfd",
+      "esl-claims-text.sbs",
+      "esl-online-claims-alert.cfd",
+      "esl-online-claims-alert.sbs",
+      "esl-online-claims-text.cfd",
+      "esl-online-claims-text.sbs",
+      "esl-org-claims-msg.cfd",
+      "esl-org-claims-msg.sbs",
+      "esl-org-claims-text.cfd",
+      "esl-org-claims-text.sbs",
+      "esl-org-claims-verify.cfd",
+      "esl-org-claims-verify.sbs"
     ],
     "maple": [
       "cypressmaple.bond",
@@ -139,6 +130,15 @@
       "simaple.cyou",
       "thornmaple.bond",
       "wingmaple.cyou"
+    ],
+    "portal": [
+      "dragonmoneyofportal96.sbs",
+      "serviceportals.bond",
+      "serviceportals.cfd",
+      "serviceportals.cyou",
+      "serviceportals.icu",
+      "serviceportals.qpon",
+      "serviceportals.sbs"
     ],
     "lido": [
       "lido88id.cfd",
@@ -161,6 +161,18 @@
       "esl-org-claims-verify.cfd",
       "esl-org-claims-verify.sbs"
     ],
+    "hop": [
+      "065hop.bond",
+      "0thopktd.cyou",
+      "codashop.cfd",
+      "edgehop.cfd",
+      "hopezaa.cyou",
+      "mshops.cfd",
+      "onshopo.cfd",
+      "sipshopid.cfd",
+      "vicishop.sbs",
+      "xcodashop.cfd"
+    ],
     "login": [
       "alexislogin.cfd",
       "asiatogel88login.cfd",
@@ -179,18 +191,6 @@
       "engmxfj.sbs",
       "qgmxi3mm.sbs",
       "wialn7gmxdvu.sbs"
-    ],
-    "hop": [
-      "065hop.bond",
-      "0thopktd.cyou",
-      "codashop.cfd",
-      "edgehop.cfd",
-      "hopezaa.cyou",
-      "mshops.cfd",
-      "onshopo.cfd",
-      "sipshopid.cfd",
-      "vicishop.sbs",
-      "xcodashop.cfd"
     ],
     "neo": [
       "jineo3.bond",
@@ -230,6 +230,20 @@
       "mzdengjitong.bond",
       "sanjitoto.cfd"
     ],
+    "iron": [
+      "aameirongds.cfd",
+      "avirones9t0.buzz",
+      "ff-meirongds.cyou",
+      "ggmeirongds.cyou",
+      "ttmeirongds.cyou"
+    ],
+    "gaming": [
+      "duogamingid.cfd",
+      "lapakgaming.cfd",
+      "opelgaming.cfd",
+      "ptgamingph.buzz",
+      "sobatgaming.cfd"
+    ],
     "ondo": [
       "condoservers.cfd",
       "hondototo.cfd",
@@ -244,13 +258,6 @@
       "zoom188.cfd",
       "zooma-ru2026-amp.buzz"
     ],
-    "iron": [
-      "aameirongds.cfd",
-      "avirones9t0.buzz",
-      "ff-meirongds.cyou",
-      "ggmeirongds.cyou",
-      "ttmeirongds.cyou"
-    ],
     "ledger": [
       "ledgeriver.cyou",
       "llcfeeledger.bond",
@@ -258,18 +265,9 @@
       "monthledger.sbs",
       "quayledger.icu"
     ],
-    "gaming": [
-      "duogamingid.cfd",
-      "lapakgaming.cfd",
-      "opelgaming.cfd",
-      "ptgamingph.buzz",
-      "sobatgaming.cfd"
-    ],
-    "rug": [
-      "gmrug.cfd",
-      "kmprugt.cyou",
-      "kmprugt.icu",
-      "kmprugt.sbs"
+    "drift": [
+      "drifts8.cfd",
+      "driftwave.cyou"
     ],
     "eos": [
       "88eos0.bond",
@@ -277,34 +275,36 @@
       "idvideosex.sbs",
       "rusvideos.icu"
     ],
-    "drift": [
-      "drifts8.cfd",
-      "driftwave.cyou"
+    "rug": [
+      "gmrug.cfd",
+      "kmprugt.cyou",
+      "kmprugt.icu",
+      "kmprugt.sbs"
     ],
-    "plume": [
-      "plumeember.bond",
-      "plumetidal.cyou",
-      "wheatplume.bond"
-    ],
-    "flint": [
-      "crispflint.bond",
-      "flintjade.bond",
-      "flintswift57.cyou"
+    "quest": [
+      "equest6.cfd",
+      "questionees.sbs",
+      "questxmasgo.cfd"
     ],
     "meme": [
       "meme-defense.cyou",
       "memektoto.cfd",
       "umememsxl.cyou"
     ],
-    "bank": [
-      "lbankch.sbs",
-      "lbankzh.sbs",
-      "ltbank.cfd"
+    "flint": [
+      "crispflint.bond",
+      "flintjade.bond",
+      "flintswift57.cyou"
     ],
     "cs2": [
       "mimics2.cfd",
       "p8cs2wl.bond",
       "ribencs29.cyou"
+    ],
+    "drop": [
+      "droppi6.cfd",
+      "loot-drop-333.icu",
+      "valdrop.cfd"
     ]
   }
 }
