@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-28",
-  "count": 4,
+  "generated": "2026-12-29",
+  "count": 1,
   "ips": [
     {
       "ip": "207.207.210.107",
-      "count": 9,
+      "count": 7,
       "country": "US",
       "domains": [
         "healthroll.cyou",
@@ -13,42 +13,7 @@
         "noxsunucu4.cfd",
         "noxsunucu8.cfd",
         "skylink.bond",
-        "sunxsunucu7.cfd",
-        "t5284.icu",
-        "yiyuanjichang.sbs"
-      ]
-    },
-    {
-      "ip": "188.114.97.3",
-      "count": 5,
-      "country": "",
-      "domains": [
-        "driftcometg.buzz",
-        "feimaoyun.sbs",
-        "feiniaoyun.sbs",
-        "ms5yy606x.buzz",
-        "xlxizrkv.buzz"
-      ]
-    },
-    {
-      "ip": "45.197.20.6",
-      "count": 4,
-      "country": "SG",
-      "domains": [
-        "reeltube.sbs",
-        "royal99.cfd",
-        "royal99.cyou",
-        "royal99.sbs"
-      ]
-    },
-    {
-      "ip": "188.114.96.3",
-      "count": 3,
-      "country": "",
-      "domains": [
-        "d7owlvp6e.buzz",
-        "dageyun.sbs",
-        "yifenjichang.sbs"
+        "sunxsunucu7.cfd"
       ]
     }
   ]
