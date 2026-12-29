@@ -1,19 +1,43 @@
 {
   "generated": "2026-12-29",
-  "count": 1,
+  "count": 3,
   "ips": [
     {
       "ip": "207.207.210.107",
-      "count": 7,
+      "count": 9,
       "country": "US",
       "domains": [
+        "7c7.icu",
         "healthroll.cyou",
+        "lordfilmsassy.cfd",
         "lordserials-serials.icu",
         "noxsunucu1.cfd",
         "noxsunucu4.cfd",
         "noxsunucu8.cfd",
         "skylink.bond",
         "sunxsunucu7.cfd"
+      ]
+    },
+    {
+      "ip": "188.114.97.3",
+      "count": 5,
+      "country": "",
+      "domains": [
+        "adrsguncel.icu",
+        "driftcometg.buzz",
+        "giriss-ampp.icu",
+        "hindisexxxxvideos.icu",
+        "huaijiuqiannv.sbs"
+      ]
+    },
+    {
+      "ip": "45.197.20.6",
+      "count": 3,
+      "country": "SG",
+      "domains": [
+        "christmasevent.cfd",
+        "filmorax.cfd",
+        "filmorax.sbs"
       ]
     }
   ]

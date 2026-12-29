@@ -72,19 +72,23 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         10 (90.9%)
-AU  █░░░░░░░░░░░░░░░░░          1 (9.1%)
+US  ██████████████████         15 (68.2%)
+SG  ██░░░░░░░░░░░░░░░░          2 (9.1%)
+SC  ██░░░░░░░░░░░░░░░░          2 (9.1%)
+AU  █░░░░░░░░░░░░░░░░░          1 (4.5%)
+NL  █░░░░░░░░░░░░░░░░░          1 (4.5%)
+FR  █░░░░░░░░░░░░░░░░░          1 (4.5%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-29` | 17,435 | **1.0×** |
+| `2026-12-29` | 40,957 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`gift (74)` &middot; `dia (68)` &middot; `login (61)` &middot; `bonus (23)` &middot; `hop (15)` &middot; `neo (11)` &middot; `maple (9)` &middot; `verify (9)` &middot; `claim (9)` &middot; `alert (8)` &middot; `gmx (8)` &middot; `xrp (8)` &middot; `manta (8)` &middot; `eos (8)` &middot; `bofa (8)`
+`dia (96)` &middot; `gift (75)` &middot; `bonus (66)` &middot; `login (62)` &middot; `hop (37)` &middot; `neo (20)` &middot; `maple (19)` &middot; `gaming (17)` &middot; `official (14)` &middot; `sui (14)` &middot; `portal (12)` &middot; `tron (12)` &middot; `eos (11)` &middot; `xrp (10)` &middot; `claim (9)`
 
 ### 📥 Download Threat Intelligence
 
