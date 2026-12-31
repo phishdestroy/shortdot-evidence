@@ -39,7 +39,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-30`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-31`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -63,7 +63,7 @@ They were meant to be <i>counted.</i><br/>
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
 | `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
-| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 1 | — | $467,654 |
+| `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 2 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
 
@@ -72,23 +72,19 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████          6 (35.3%)
-DE  ███████████████░░░          5 (29.4%)
-SG  ██████░░░░░░░░░░░░          2 (11.8%)
-SC  ██████░░░░░░░░░░░░          2 (11.8%)
-NL  ███░░░░░░░░░░░░░░░          1 (5.9%)
-FR  ███░░░░░░░░░░░░░░░          1 (5.9%)
+DE  ██████████████████          5 (83.3%)
+US  ███░░░░░░░░░░░░░░░          1 (16.7%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-30` | 64,517 | **1.0×** |
+| `2026-12-31` | 40,995 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (126)` &middot; `bonus (86)` &middot; `sui (43)` &middot; `hop (38)` &middot; `portal (34)` &middot; `official (28)` &middot; `gmx (20)` &middot; `gaming (17)` &middot; `neo (17)` &middot; `bofa (15)` &middot; `maple (14)` &middot; `eos (13)` &middot; `xrp (11)` &middot; `taiko (10)` &middot; `tron (10)`
+`dia (98)` &middot; `bonus (43)` &middot; `sui (34)` &middot; `portal (28)` &middot; `gmx (20)` &middot; `official (18)` &middot; `hop (16)` &middot; `bofa (15)` &middot; `eos (10)` &middot; `drift (10)` &middot; `taiko (10)` &middot; `profit (9)` &middot; `xrp (9)` &middot; `neo (8)` &middot; `nft (8)`
 
 ### 📥 Download Threat Intelligence
 
