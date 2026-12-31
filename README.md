@@ -59,10 +59,10 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
-| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 0 | — | $735,990 |
+| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 3 | — | $735,990 |
 | `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 2 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
@@ -72,19 +72,24 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-DE  ██████████████████          5 (83.3%)
-US  ███░░░░░░░░░░░░░░░          1 (16.7%)
+DE  ██████████████████          6 (40.0%)
+US  ████████████░░░░░░          4 (26.7%)
+SE  ███░░░░░░░░░░░░░░░          1 (6.7%)
+SG  ███░░░░░░░░░░░░░░░          1 (6.7%)
+NL  ███░░░░░░░░░░░░░░░          1 (6.7%)
+CH  ███░░░░░░░░░░░░░░░          1 (6.7%)
+FR  ███░░░░░░░░░░░░░░░          1 (6.7%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-12-31` | 40,995 | **1.0×** |
+| `2026-12-31` | 154,365 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (98)` &middot; `bonus (43)` &middot; `sui (34)` &middot; `portal (28)` &middot; `gmx (20)` &middot; `official (18)` &middot; `hop (16)` &middot; `bofa (15)` &middot; `eos (10)` &middot; `drift (10)` &middot; `taiko (10)` &middot; `profit (9)` &middot; `xrp (9)` &middot; `neo (8)` &middot; `nft (8)`
+`dia (190)` &middot; `bonus (121)` &middot; `sui (67)` &middot; `official (62)` &middot; `gmx (60)` &middot; `hop (47)` &middot; `login (43)` &middot; `portal (36)` &middot; `base (29)` &middot; `bnb (28)` &middot; `xrp (26)` &middot; `bofa (26)` &middot; `rug (26)` &middot; `okx (26)` &middot; `eos (24)`
 
 ### 📥 Download Threat Intelligence
 
