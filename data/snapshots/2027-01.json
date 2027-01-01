@@ -1,10 +1,10 @@
 {
   "month": "2027-01",
   "generated": "2027-01-01",
-  "total_domains": 113370,
-  "total_rev_retail": 1346761.8,
-  "total_rev_wholesale": 91231.6,
-  "total_icann_fees": 208942.5,
+  "total_domains": 160414,
+  "total_rev_retail": 1883504.86,
+  "total_rev_wholesale": 131804.55,
+  "total_icann_fees": 220703.5,
   "avg_reg_days": 365,
   "deployment_rate": 0.0,
   "fresh_pct": 100.0,
@@ -14,59 +14,59 @@
   "legit_count": 0,
   "tld_stats": {
     "icu": {
-      "count": 1069,
+      "count": 1881,
       "deployed": 5,
-      "no_ip": 1064,
-      "deploy_rate": 0.5,
-      "revenue": 694.85,
+      "no_ip": 1876,
+      "deploy_rate": 0.3,
+      "revenue": 1222.65,
       "price": 0.65
     },
     "bond": {
-      "count": 2539,
-      "deployed": 0,
-      "no_ip": 2539,
+      "count": 3883,
+      "deployed": 1,
+      "no_ip": 3882,
       "deploy_rate": 0.0,
-      "revenue": 16503.5,
+      "revenue": 25239.5,
       "price": 6.5
     },
     "cyou": {
-      "count": 92626,
-      "deployed": 1,
-      "no_ip": 92625,
+      "count": 133349,
+      "deployed": 2,
+      "no_ip": 133347,
       "deploy_rate": 0.0,
-      "revenue": 60206.9,
+      "revenue": 86676.85,
       "price": 0.65
     },
     "sbs": {
-      "count": 1901,
-      "deployed": 4,
-      "no_ip": 1897,
-      "deploy_rate": 0.2,
-      "revenue": 1235.65,
+      "count": 3035,
+      "deployed": 16,
+      "no_ip": 3019,
+      "deploy_rate": 0.5,
+      "revenue": 1972.75,
       "price": 0.65
     },
     "cfd": {
-      "count": 14198,
-      "deployed": 1,
-      "no_ip": 14197,
+      "count": 16407,
+      "deployed": 7,
+      "no_ip": 16400,
       "deploy_rate": 0.0,
-      "revenue": 9228.7,
+      "revenue": 10664.55,
       "price": 0.65
     },
     "buzz": {
-      "count": 1026,
-      "deployed": 1,
-      "no_ip": 1025,
-      "deploy_rate": 0.1,
-      "revenue": 3334.5,
+      "count": 1841,
+      "deployed": 4,
+      "no_ip": 1837,
+      "deploy_rate": 0.2,
+      "revenue": 5983.25,
       "price": 3.25
     },
     "qpon": {
-      "count": 11,
+      "count": 18,
       "deployed": 0,
-      "no_ip": 11,
+      "no_ip": 18,
       "deploy_rate": 0.0,
-      "revenue": 27.5,
+      "revenue": 45.0,
       "price": 2.5
     }
   }
