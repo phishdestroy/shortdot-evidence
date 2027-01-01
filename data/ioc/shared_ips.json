@@ -1,26 +1,5 @@
 {
-  "generated": "2026-12-31",
-  "count": 2,
-  "ips": [
-    {
-      "ip": "207.207.210.229",
-      "count": 3,
-      "country": "US",
-      "domains": [
-        "kmal.sbs",
-        "powershell.icu",
-        "sobo.buzz"
-      ]
-    },
-    {
-      "ip": "64.190.63.222",
-      "count": 3,
-      "country": "DE",
-      "domains": [
-        "righteous.cfd",
-        "stride.cfd",
-        "thrill.cfd"
-      ]
-    }
-  ]
+  "generated": "2027-01-01",
+  "count": 0,
+  "ips": []
 }
