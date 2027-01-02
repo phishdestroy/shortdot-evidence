@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01",
-  "count": 2,
+  "generated": "2027-01-02",
+  "count": 1,
   "ips": [
     {
       "ip": "162.218.31.156",
@@ -18,16 +18,6 @@
         "71135.sbs",
         "80443.sbs",
         "80715.sbs"
-      ]
-    },
-    {
-      "ip": "207.207.210.229",
-      "count": 3,
-      "country": "US",
-      "domains": [
-        "599592xo.cfd",
-        "powershell.icu",
-        "sobo.buzz"
       ]
     }
   ]

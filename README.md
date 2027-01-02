@@ -39,7 +39,7 @@ They were meant to be <i>counted.</i><br/>
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2027-01-01`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2027-01-02`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>4,634,540</strong></td>
@@ -59,10 +59,10 @@ They were meant to be <i>counted.</i><br/>
 
 | TLD | Domains | Active | No IP (dead) | Confirmed Malicious | Verified Legit | Est. Revenue |
 |:--|--:|--:|--:|--:|--:|--:|
-| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 1 | — | $408,874 |
+| `.icu` | 629,037 | 325,633 (51.8%) | 303,404 | 0 | — | $408,874 |
 | `.bond` | 1,193,820 | 302,224 (25.3%) | 891,596 | 0 | — | $7,759,830 |
 | `.cyou` | 597,722 | 270,154 (45.2%) | 327,568 | 0 | — | $388,519 |
-| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 2 | — | $735,990 |
+| `.sbs` | 1,132,292 | 473,354 (41.8%) | 658,938 | 1 | — | $735,990 |
 | `.cfd` | 719,467 | 302,460 (42.0%) | 417,007 | 0 | — | $467,654 |
 | `.buzz` | 289,803 | 200,072 (69.0%) | 89,731 | 0 | — | $941,860 |
 | `.qpon` | 72,399 | 37,631 (52.0%) | 34,768 | 0 | — | $180,998 |
@@ -72,25 +72,19 @@ They were meant to be <i>counted.</i><br/>
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████         17 (63.0%)
-HK  ████░░░░░░░░░░░░░░          4 (14.8%)
-SE  █░░░░░░░░░░░░░░░░░          1 (3.7%)
-SG  █░░░░░░░░░░░░░░░░░          1 (3.7%)
-NL  █░░░░░░░░░░░░░░░░░          1 (3.7%)
-CH  █░░░░░░░░░░░░░░░░░          1 (3.7%)
-FR  █░░░░░░░░░░░░░░░░░          1 (3.7%)
-DE  █░░░░░░░░░░░░░░░░░          1 (3.7%)
+US  ██████████████████         14 (77.8%)
+HK  █████░░░░░░░░░░░░░          4 (22.2%)
 ```
 
 ### 📈 Registration Burst Days
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2027-01-01` | 160,414 | **1.0×** |
+| `2027-01-02` | 47,044 | **1.0×** |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`dia (533)` &middot; `login (507)` &middot; `sui (110)` &middot; `bonus (109)` &middot; `gmx (54)` &middot; `official (48)` &middot; `hop (38)` &middot; `rug (37)` &middot; `bnb (28)` &middot; `alert (26)` &middot; `base (25)` &middot; `xrp (24)` &middot; `xlm (24)` &middot; `eos (22)` &middot; `okx (22)`
+`login (469)` &middot; `dia (441)` &middot; `sui (77)` &middot; `bonus (31)` &middot; `alert (26)` &middot; `rug (17)` &middot; `gmx (14)` &middot; `wallet (13)` &middot; `shiba (12)` &middot; `manta (12)` &middot; `web3 (11)` &middot; `astar (9)` &middot; `billing (9)` &middot; `boba (8)` &middot; `eos (8)`
 
 ### 📥 Download Threat Intelligence
 
